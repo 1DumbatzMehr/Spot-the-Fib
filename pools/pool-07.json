@@ -1,0 +1,1002 @@
+[
+{
+"d": "easy",
+"s": [
+"Amazon started out by selling shoes online.",
+"Amazon started out as an online bookstore.",
+"Jeff Bezos founded Amazon in 1994."
+],
+"lie": 0,
+"n": "Amazon started by selling books online."
+},
+{
+"d": "easy",
+"s": [
+"Amazon was founded in Washington State.",
+"Amazon started in a garage in Silicon Valley, California.",
+"Bezos started Amazon in the garage of a rented house."
+],
+"lie": 1,
+"n": "It started in a garage in Bellevue, Washington."
+},
+{
+"d": "easy",
+"s": [
+"The Amazon logo includes an orange arrow shaped like a smile.",
+"The Amazon wordmark is written in lowercase letters.",
+"The logo's smile arrow connects the letters A and X."
+],
+"lie": 2,
+"n": "The arrow connects A to Z, suggesting Amazon sells everything."
+},
+{
+"d": "easy",
+"s": [
+"Amazon Prime started as a video streaming service.",
+"Amazon Prime began in the United States in 2005.",
+"Prime originally offered free two-day shipping."
+],
+"lie": 0,
+"n": "Prime started as a shipping program; streaming came later."
+},
+{
+"d": "easy",
+"s": [
+"The Kindle is an e-reader sold by Amazon.",
+"The first Kindle was released in 2012.",
+"Kindle e-readers use e-ink screens that read well in sunlight."
+],
+"lie": 1,
+"n": "The first Kindle was released in 2007."
+},
+{
+"d": "easy",
+"s": [
+"The Amazon Echo is a smart speaker.",
+"Echo devices respond to the voice assistant Alexa.",
+"The first Amazon Echo went on sale in 2009."
+],
+"lie": 2,
+"n": "The Echo was introduced in 2014."
+},
+{
+"d": "easy",
+"s": [
+"AWS began as Amazon's video game studio.",
+"AWS stands for Amazon Web Services.",
+"AWS launched its S3 storage service in 2006."
+],
+"lie": 0,
+"n": "AWS is Amazon's cloud computing business."
+},
+{
+"d": "easy",
+"s": [
+"Zappos started as an online shoe store.",
+"Amazon bought Zappos in 1999.",
+"Zappos is known for its customer service."
+],
+"lie": 1,
+"n": "Amazon bought Zappos in 2009."
+},
+{
+"d": "easy",
+"s": [
+"Amazon acquired Whole Foods Market in 2017.",
+"Whole Foods is a grocery chain.",
+"Whole Foods was founded in Seattle."
+],
+"lie": 2,
+"n": "Whole Foods was founded in Austin, Texas, in 1980."
+},
+{
+"d": "easy",
+"s": [
+"Audible mainly sells video games.",
+"Amazon acquired Audible in 2008.",
+"Audible sells audiobooks."
+],
+"lie": 0,
+"n": "Audible is an audiobook service."
+},
+{
+"d": "easy",
+"s": [
+"Amazon bought IMDb in 1998.",
+"IMDb stands for International Movie Distribution Bureau.",
+"IMDb lists information about films and TV shows."
+],
+"lie": 1,
+"n": "IMDb stands for Internet Movie Database."
+},
+{
+"d": "easy",
+"s": [
+"The first Prime Day took place in July 2015.",
+"Prime Day deals are for Prime members.",
+"Prime Day was created to mark Amazon's 10th anniversary."
+],
+"lie": 2,
+"n": "Prime Day marked Amazon's 20th anniversary."
+},
+{
+"d": "easy",
+"s": [
+"The Amazon River empties into the Pacific Ocean.",
+"Amazon is named after the Amazon River.",
+"The Amazon River flows through Brazil."
+],
+"lie": 0,
+"n": "The Amazon River empties into the Atlantic Ocean."
+},
+{
+"d": "easy",
+"s": [
+"Early Amazon employees made desks from wooden doors.",
+"Early Amazon desks were made from old shipping barrels.",
+"Door desks symbolize Amazon's frugality."
+],
+"lie": 1,
+"n": "Early Amazon desks were made from doors."
+},
+{
+"d": "easy",
+"s": [
+"Amazon's two-pizza rule says teams should be small enough to share two pizzas.",
+"The two-pizza rule is associated with Jeff Bezos.",
+"The two-pizza rule says every team needs two managers."
+],
+"lie": 2,
+"n": "Teams should be small enough to feed with two pizzas."
+},
+{
+"d": "easy",
+"s": [
+"The famous Amazon memo format is limited to sixty pages.",
+"Amazon senior meetings often begin with silent reading of a written memo.",
+"Bezos disliked slide decks in senior meetings."
+],
+"lie": 0,
+"n": "The famous format is a six-page memo."
+},
+{
+"d": "easy",
+"s": [
+"Customer Obsession is an Amazon Leadership Principle.",
+"Think Small is an Amazon Leadership Principle.",
+"Frugality is an Amazon Leadership Principle."
+],
+"lie": 1,
+"n": "The real principle is Think Big."
+},
+{
+"d": "easy",
+"s": [
+"Amazon's headquarters is in Seattle, Washington.",
+"Amazon's second headquarters, HQ2, is in Arlington, Virginia.",
+"Amazon's second headquarters is in Austin, Texas."
+],
+"lie": 2,
+"n": "HQ2 is in Arlington, Virginia."
+},
+{
+"d": "easy",
+"s": [
+"The first Amazon Go store opened in 2008.",
+"Amazon Go stores let shoppers walk out without a checkout line.",
+"Amazon Go uses cameras and sensors to track items."
+],
+"lie": 0,
+"n": "The first Amazon Go store opened to the public in 2018."
+},
+{
+"d": "easy",
+"s": [
+"The Amazon rainforest is the world's largest tropical rainforest.",
+"Most of the Amazon rainforest lies in Colombia.",
+"The Amazon rainforest spans parts of nine countries."
+],
+"lie": 1,
+"n": "Most of the Amazon rainforest lies in Brazil."
+},
+{
+"d": "easy",
+"s": [
+"Some Amazon river dolphins are pink.",
+"Amazon river dolphins are called botos.",
+"Amazon river dolphins live only in salt water."
+],
+"lie": 2,
+"n": "Amazon river dolphins live in fresh water."
+},
+{
+"d": "easy",
+"s": [
+"Jeff is an Alexa wake word option.",
+"Alexa devices can be set to answer to the word Echo.",
+"Computer is an Alexa wake word option."
+],
+"lie": 0,
+"n": "Alexa wake words include Alexa, Echo, Computer and Amazon."
+},
+{
+"d": "easy",
+"s": [
+"Bezos was Amazon's CEO from its founding until 2021.",
+"Werner Vogels succeeded Bezos as Amazon's CEO.",
+"Bezos stayed on as executive chair after stepping down."
+],
+"lie": 1,
+"n": "Andy Jassy succeeded Bezos as CEO in 2021."
+},
+{
+"d": "easy",
+"s": [
+"Jeff Bezos was born in Albuquerque, New Mexico.",
+"Bezos studied at Princeton University.",
+"Bezos graduated from Harvard University."
+],
+"lie": 2,
+"n": "Bezos graduated from Princeton University."
+},
+{
+"d": "easy",
+"s": [
+"Amazon says it aims to be Earth's largest retailer.",
+"Amazon says it aims to be Earth's most customer-centric company.",
+"Bezos urged Amazon to obsess over customers rather than competitors."
+],
+"lie": 0,
+"n": "Amazon's stated aim is to be Earth's most customer-centric company."
+},
+{
+"d": "easy",
+"s": [
+"Amazon bought Ring in 2018.",
+"Amazon bought Ring in 2008.",
+"Ring began life under the name Doorbot."
+],
+"lie": 1,
+"n": "Amazon bought Ring in 2018."
+},
+{
+"d": "easy",
+"s": [
+"The Marvelous Mrs. Maisel is a Prime Video series.",
+"Mrs. Maisel follows a woman who becomes a stand-up comedian.",
+"The Marvelous Mrs. Maisel is set in 1980s Los Angeles."
+],
+"lie": 2,
+"n": "It is set in 1950s New York."
+},
+{
+"d": "easy",
+"s": [
+"The Fire Phone launched in 2010.",
+"Amazon sold a smartphone called the Fire Phone.",
+"The Fire Phone was discontinued in 2015."
+],
+"lie": 0,
+"n": "The Fire Phone launched in 2014."
+},
+{
+"d": "easy",
+"s": [
+"Bezos founded the space company Blue Origin.",
+"Blue Origin makes electric cars.",
+"Blue Origin's New Shepard rocket is named after Alan Shepard."
+],
+"lie": 1,
+"n": "Blue Origin builds rockets."
+},
+{
+"d": "easy",
+"s": [
+"In 2018 some Alexa devices laughed without being asked.",
+"Amazon blamed the laughter on false triggers of the laugh command.",
+"In 2018 some Alexa devices randomly began barking."
+],
+"lie": 2,
+"n": "In 2018 some Alexa devices randomly laughed."
+},
+{
+"d": "easy",
+"s": [
+"Fire OS is based on Windows.",
+"Amazon released the Kindle Fire tablet in 2011.",
+"Fire tablets run Fire OS, which is based on Android."
+],
+"lie": 0,
+"n": "Fire OS is based on Android."
+},
+{
+"d": "easy",
+"s": [
+"Bezos bought the Washington Post in 2013.",
+"Amazon bought the New York Times in 2013.",
+"Bezos bought the Washington Post personally, not through Amazon."
+],
+"lie": 1,
+"n": "Bezos bought the Washington Post, not the New York Times."
+},
+{
+"d": "easy",
+"s": [
+"The Rings of Power is a Prime Video series.",
+"The Rings of Power is set in Middle-earth.",
+"The Rings of Power is based on the Harry Potter books."
+],
+"lie": 2,
+"n": "It is based on Tolkien's Middle-earth."
+},
+{
+"d": "easy",
+"s": [
+"'Day 1' refers to the date of the first Prime Day.",
+"Bezos used 'Day 1' to mean keeping a startup mindset.",
+"Amazon named one of its Seattle buildings Day 1."
+],
+"lie": 0,
+"n": "Day 1 means keeping a startup mindset."
+},
+{
+"d": "easy",
+"s": [
+"Amazon bought MGM in 2022.",
+"Amazon bought Paramount in 2022.",
+"MGM's logo features a lion."
+],
+"lie": 1,
+"n": "Amazon bought MGM, not Paramount."
+},
+{
+"d": "easy",
+"s": [
+"Pressing an Amazon Dash Button reordered a product.",
+"Many people thought the Dash Button was an April Fools' joke.",
+"The Dash Button delivered packages by drone."
+],
+"lie": 2,
+"n": "The Dash Button reordered products with one press."
+},
+{
+"d": "easy",
+"s": [
+"The Grand Tour premiered on Netflix.",
+"The Grand Tour was created by former Top Gear presenters.",
+"The Grand Tour is a car show on Prime Video."
+],
+"lie": 0,
+"n": "The Grand Tour premiered on Prime Video."
+},
+{
+"d": "easy",
+"s": [
+"The Amazon Spheres opened in Seattle in 2018.",
+"The Amazon Spheres are in Portland, Oregon.",
+"The Spheres are glass domes that hold a plant conservatory."
+],
+"lie": 1,
+"n": "The Amazon Spheres are in Seattle."
+},
+{
+"d": "easy",
+"s": [
+"Alexa can set timers.",
+"Alexa can play music.",
+"Alexa only works when plugged into a landline phone."
+],
+"lie": 2,
+"n": "Alexa works over Wi-Fi."
+},
+{
+"d": "easy",
+"s": [
+"Amazon.com opened to the public in 1989.",
+"Amazon.com opened to the public in July 1995.",
+"Amazon.com was launched before Google existed."
+],
+"lie": 0,
+"n": "Amazon.com opened to the public in 1995."
+},
+{
+"d": "medium",
+"s": [
+"Amazon was first called Cadabra.",
+"Amazon was first called Bookworm.",
+"A lawyer once misheard the name Cadabra as 'cadaver'."
+],
+"lie": 1,
+"n": "Amazon was first called Cadabra."
+},
+{
+"d": "medium",
+"s": [
+"Bezos wrote Amazon's business plan during a road trip west.",
+"Bezos left a New York job to start Amazon.",
+"Bezos wrote the business plan on a flight to Tokyo."
+],
+"lie": 2,
+"n": "He wrote it on a road trip to Seattle."
+},
+{
+"d": "medium",
+"s": [
+"Early Amazon advertised itself as the Galaxy's Cheapest Store.",
+"Early Amazon advertised itself as Earth's Biggest Bookstore.",
+"Amazon shipped its first orders from Washington State."
+],
+"lie": 0,
+"n": "Early slogan: Earth's Biggest Bookstore."
+},
+{
+"d": "medium",
+"s": [
+"Amazon Marketplace launched in 2000.",
+"Marketplace sellers must be Amazon employees.",
+"Marketplace lets outside sellers list items beside Amazon's own."
+],
+"lie": 1,
+"n": "Marketplace lets third-party sellers list products."
+},
+{
+"d": "medium",
+"s": [
+"Amazon patented 1-Click ordering in 1999.",
+"Apple licensed Amazon's 1-Click patent.",
+"The 1-Click patent was granted to eBay."
+],
+"lie": 2,
+"n": "The 1-Click patent was granted to Amazon."
+},
+{
+"d": "medium",
+"s": [
+"Mechanical Turk is named after a Turkish co-founder.",
+"Mechanical Turk is named after an 18th-century chess automaton.",
+"Mechanical Turk pays people for small online tasks."
+],
+"lie": 0,
+"n": "It is named after a fake chess-playing machine called the Turk."
+},
+{
+"d": "medium",
+"s": [
+"Amazon's 'working backwards' method starts with a press release for the product.",
+"Working backwards starts with writing the code first.",
+"Working backwards teams also write an FAQ."
+],
+"lie": 1,
+"n": "It starts with a press release, not code."
+},
+{
+"d": "medium",
+"s": [
+"Bezos reportedly left an empty chair in meetings.",
+"The empty chair was left empty on purpose.",
+"The empty chair was reserved for investors."
+],
+"lie": 2,
+"n": "The chair represented the customer."
+},
+{
+"d": "medium",
+"s": [
+"Bezos made the decision by flipping a coin.",
+"Bezos described a 'regret minimization framework' for leaving his job.",
+"He imagined himself at age 80 to make the choice."
+],
+"lie": 0,
+"n": "He used regret minimization, imagining himself at 80."
+},
+{
+"d": "medium",
+"s": [
+"Zappos offered new hires money to quit.",
+"Pay to Quit was first used at Amazon Studios.",
+"Amazon later offered a version called Pay to Quit."
+],
+"lie": 1,
+"n": "The idea began at Zappos."
+},
+{
+"d": "medium",
+"s": [
+"Amazon bought Goodreads in 2013.",
+"Goodreads is a book review site.",
+"Amazon bought Goodreads in 2003."
+],
+"lie": 2,
+"n": "Amazon bought Goodreads in 2013."
+},
+{
+"d": "medium",
+"s": [
+"Kiva Systems made delivery drones.",
+"Amazon bought robotics firm Kiva Systems in 2012.",
+"Kiva became Amazon Robotics."
+],
+"lie": 0,
+"n": "Kiva Systems made warehouse robots."
+},
+{
+"d": "medium",
+"s": [
+"Amazon warehouses often store items wherever there is open space.",
+"Amazon warehouses sort every item alphabetically by title.",
+"Computers track where each item is stored."
+],
+"lie": 1,
+"n": "Items are stored by open space, tracked by computer."
+},
+{
+"d": "medium",
+"s": [
+"A corgi named Rufus was an early Amazon office dog.",
+"Amazon named a Seattle building after Rufus.",
+"Rufus was a parrot."
+],
+"lie": 2,
+"n": "Rufus was a Welsh corgi."
+},
+{
+"d": "medium",
+"s": [
+"Project Kuiper is Amazon's electric vehicle project.",
+"Project Kuiper is Amazon's satellite internet project.",
+"Project Kuiper is named after the Kuiper Belt."
+],
+"lie": 0,
+"n": "Project Kuiper is a satellite internet project."
+},
+{
+"d": "medium",
+"s": [
+"S3 stands for Simple Storage Service.",
+"EC2 stands for Easy Cloud Cache.",
+"EC2 is a service that rents out virtual servers."
+],
+"lie": 1,
+"n": "EC2 stands for Elastic Compute Cloud."
+},
+{
+"d": "medium",
+"s": [
+"AWS holds a yearly conference called re:Invent.",
+"The first re:Invent was held in 2012.",
+"re:Invent is held in Seattle each year."
+],
+"lie": 2,
+"n": "re:Invent is usually held in Las Vegas."
+},
+{
+"d": "medium",
+"s": [
+"Amazon's error page shows photos of warehouse robots.",
+"Amazon's error page shows photos of staff dogs.",
+"In 2018 Prime Day site trouble led many to see that dog page."
+],
+"lie": 0,
+"n": "Amazon's error page shows photos of dogs."
+},
+{
+"d": "medium",
+"s": [
+"Amazon lets customers rate products with stars.",
+"Customer reviews were first added to Amazon in 2010.",
+"Customer reviews have been on Amazon since 1995."
+],
+"lie": 1,
+"n": "Reviews have been on Amazon since 1995."
+},
+{
+"d": "medium",
+"s": [
+"Spanish explorer Francisco de Orellana traveled down the river in the 1540s.",
+"Orellana reported fighting women warriors, which inspired the river's name.",
+"The river was named after a Portuguese king."
+],
+"lie": 2,
+"n": "It was named after warrior women from Greek myth."
+},
+{
+"d": "medium",
+"s": [
+"The first Kindle took a year to sell out.",
+"The first Kindle sold out in a few hours.",
+"The first Kindle launched in November 2007."
+],
+"lie": 0,
+"n": "It sold out in about five and a half hours."
+},
+{
+"d": "medium",
+"s": [
+"Bias for Action is an Amazon Leadership Principle.",
+"Bias for Caution is an Amazon Leadership Principle.",
+"Earn Trust is an Amazon Leadership Principle."
+],
+"lie": 1,
+"n": "The real principle is Bias for Action."
+},
+{
+"d": "medium",
+"s": [
+"Dive Deep is an Amazon Leadership Principle.",
+"Have Backbone; Disagree and Commit is an Amazon Leadership Principle.",
+"Move Fast and Break Things is an Amazon Leadership Principle."
+],
+"lie": 2,
+"n": "That motto is Facebook's, not an Amazon principle."
+},
+{
+"d": "medium",
+"s": [
+"Delegate and Defer is an Amazon Leadership Principle.",
+"Ownership is an Amazon Leadership Principle.",
+"Invent and Simplify is an Amazon Leadership Principle."
+],
+"lie": 0,
+"n": "Delegate and Defer is not an Amazon principle."
+},
+{
+"d": "medium",
+"s": [
+"Insist on the Highest Standards is an Amazon Leadership Principle.",
+"Win at All Costs is an Amazon Leadership Principle.",
+"Learn and Be Curious is an Amazon Leadership Principle."
+],
+"lie": 1,
+"n": "Win at All Costs is not an Amazon principle."
+},
+{
+"d": "medium",
+"s": [
+"Amazon bought Woot in 2010.",
+"Woot built its name on one deal a day.",
+"Woot sells only books."
+],
+"lie": 2,
+"n": "Woot is known for one deal a day."
+},
+{
+"d": "medium",
+"s": [
+"Bezos worked at Microsoft before Amazon.",
+"Bezos worked at a New York hedge fund before Amazon.",
+"The fund was D. E. Shaw."
+],
+"lie": 0,
+"n": "Bezos worked at hedge fund D. E. Shaw."
+},
+{
+"d": "medium",
+"s": [
+"Amazon went public in 1997.",
+"Amazon went public on the New York Stock Exchange.",
+"Amazon's stock ticker is AMZN."
+],
+"lie": 1,
+"n": "Amazon went public on the Nasdaq."
+},
+{
+"d": "medium",
+"s": [
+"Near Manaus, the dark Rio Negro meets the paler Solimoes river.",
+"The two rivers run side by side for a distance before mixing.",
+"Near Manaus, the Amazon meets the Orinoco."
+],
+"lie": 2,
+"n": "The Rio Negro meets the Solimoes there."
+},
+{
+"d": "medium",
+"s": [
+"The Amazon's tidal bore is called La Nina.",
+"The Amazon has a tidal bore called the pororoca.",
+"Surfers ride the pororoca wave."
+],
+"lie": 0,
+"n": "The tidal bore is called the pororoca."
+},
+{
+"d": "medium",
+"s": [
+"Under Fulfillment by Amazon, sellers send inventory to Amazon warehouses.",
+"Under FBA, sellers must ship each order themselves.",
+"Under FBA, Amazon packs and ships the orders."
+],
+"lie": 1,
+"n": "Under FBA, Amazon ships the orders."
+},
+{
+"d": "medium",
+"s": [
+"The Kindle Fire HDX had a 'Mayday' button for live video help.",
+"Mayday connected users to a support advisor.",
+"The Mayday button called a delivery robot."
+],
+"lie": 2,
+"n": "Mayday connected users to a live support advisor."
+},
+{
+"d": "medium",
+"s": [
+"Alexa was named after Bezos's daughter.",
+"The name Alexa was reportedly chosen partly because of its hard consonant sound.",
+"Alexa is reportedly a nod to the Library of Alexandria."
+],
+"lie": 0,
+"n": "Alexa is reportedly a nod to the Library of Alexandria."
+},
+{
+"d": "medium",
+"s": [
+"The word kindle means to light a fire.",
+"Kindle is named after Bezos's dog.",
+"Amazon picked the name to suggest igniting reading."
+],
+"lie": 1,
+"n": "Kindle means to light a fire."
+},
+{
+"d": "medium",
+"s": [
+"Amazon bought Twitch in 2014.",
+"Twitch is a livestreaming site popular with gamers.",
+"Amazon bought Twitch in 2004."
+],
+"lie": 2,
+"n": "Amazon bought Twitch in 2014."
+},
+{
+"d": "hard",
+"s": [
+"Amazon's first sold item was a music CD.",
+"Amazon's first customer order was a science book by Douglas Hofstadter.",
+"Amazon's first order shipped in 1995."
+],
+"lie": 0,
+"n": "Amazon's first sold item was a book."
+},
+{
+"d": "hard",
+"s": [
+"SQS was the first public AWS service.",
+"EC2 was the first public AWS service.",
+"S3 and EC2 followed in 2006."
+],
+"lie": 1,
+"n": "SQS was the first public AWS service."
+},
+{
+"d": "hard",
+"s": [
+"AWS Snowmobile is a truck that hauls huge amounts of data.",
+"AWS Snowball is a portable data transfer device.",
+"AWS Snowmobile is a delivery drone."
+],
+"lie": 2,
+"n": "Snowmobile is a data-hauling truck."
+},
+{
+"d": "hard",
+"s": [
+"Amazon's early headquarters was a former brewery.",
+"Amazon's early headquarters was in Seattle's Pacific Tower.",
+"Pacific Tower was once a hospital building."
+],
+"lie": 0,
+"n": "It was a former hospital building."
+},
+{
+"d": "hard",
+"s": [
+"Typing relentless.com takes you to Amazon.",
+"Typing bookworm.com takes you to Amazon.",
+"Bezos once considered naming the company Relentless."
+],
+"lie": 1,
+"n": "relentless.com, not bookworm.com, redirects to Amazon."
+},
+{
+"d": "hard",
+"s": [
+"Amazon posted its first profitable quarter in late 2001.",
+"Amazon lost money in its early years.",
+"Amazon posted its first profitable quarter in 1996."
+],
+"lie": 2,
+"n": "Amazon's first profitable quarter came in late 2001."
+},
+{
+"d": "hard",
+"s": [
+"Amazon's first foreign site was in Japan.",
+"Amazon's first sites outside the US were in the UK and Germany.",
+"Amazon bought UK bookseller Bookpages in 1998."
+],
+"lie": 0,
+"n": "Its first foreign sites were the UK and Germany."
+},
+{
+"d": "hard",
+"s": [
+"Amazon's Leadership Principles originally numbered 14.",
+"Amazon's Leadership Principles originally numbered 10.",
+"Two principles were added in 2021."
+],
+"lie": 1,
+"n": "They originally numbered 14."
+},
+{
+"d": "hard",
+"s": [
+"Are Right, A Lot is an Amazon Leadership Principle.",
+"Deliver Results is an Amazon Leadership Principle.",
+"Are Right, Occasionally is an Amazon Leadership Principle."
+],
+"lie": 2,
+"n": "The principle is Are Right, A Lot."
+},
+{
+"d": "hard",
+"s": [
+"Bezos's first shareholder letter appeared in 2005.",
+"Bezos attaches his 1997 shareholder letter to later letters.",
+"The 1997 letter stressed long-term thinking."
+],
+"lie": 0,
+"n": "His first shareholder letter was for 1997."
+},
+{
+"d": "hard",
+"s": [
+"The original US Prime fee was $79 a year.",
+"The original US Prime fee was $19 a year.",
+"Prime launched in 2005."
+],
+"lie": 1,
+"n": "The original US Prime fee was $79."
+},
+{
+"d": "hard",
+"s": [
+"Amazon bought Quidsi, owner of Diapers.com, in 2010.",
+"Quidsi also ran Soap.com.",
+"Quidsi owned Zappos."
+],
+"lie": 2,
+"n": "Quidsi owned Diapers.com."
+},
+{
+"d": "hard",
+"s": [
+"IMDb began as a Hollywood studio database.",
+"IMDb began as a hobby project among film fans.",
+"IMDb's early lists were shared on Usenet."
+],
+"lie": 0,
+"n": "IMDb began as a fan hobby project."
+},
+{
+"d": "hard",
+"s": [
+"Amazon's first Prime Air drone delivery was in Cambridge, England.",
+"Amazon's first Prime Air drone delivery was in Seattle.",
+"That first delivery took place in December 2016."
+],
+"lie": 1,
+"n": "The first delivery was in Cambridge, England."
+},
+{
+"d": "hard",
+"s": [
+"Vicente Pinzon found fresh water far out at sea off the Amazon in 1500.",
+"The Amazon discharges more water than any other river.",
+"Pinzon found the Amazon's mouth in 1800."
+],
+"lie": 2,
+"n": "Pinzon found it in 1500."
+},
+{
+"d": "hard",
+"s": [
+"Victoria amazonica is named after a Brazilian city.",
+"Victoria amazonica is a giant Amazon water lily.",
+"Victoria amazonica is named after Queen Victoria."
+],
+"lie": 0,
+"n": "It is named after Queen Victoria."
+},
+{
+"d": "hard",
+"s": [
+"Lab126 developed the original Kindle.",
+"Lab126 is based in Seattle, next to Amazon's HQ.",
+"Lab126 is an Amazon subsidiary."
+],
+"lie": 1,
+"n": "Lab126 is based in California."
+},
+{
+"d": "hard",
+"s": [
+"The first Kindle cost $399.",
+"The first Kindle launched in 2007.",
+"The first Kindle cost $99."
+],
+"lie": 2,
+"n": "The first Kindle cost $399."
+},
+{
+"d": "hard",
+"s": [
+"The name Zappos comes from a Japanese word.",
+"The name Zappos comes from the Spanish word for shoes.",
+"Zappos was founded in 1999."
+],
+"lie": 0,
+"n": "It comes from Spanish 'zapatos'."
+},
+{
+"d": "hard",
+"s": [
+"Bezos flew to space in July 2021.",
+"Bezos flew to space on a SpaceX Dragon.",
+"Bezos flew on Blue Origin's New Shepard."
+],
+"lie": 1,
+"n": "He flew on New Shepard."
+},
+{
+"d": "hard",
+"s": [
+"Amazon launched an auction site in 1999 to rival eBay.",
+"zShops let small sellers list goods in 1999.",
+"Amazon bought eBay in 1999."
+],
+"lie": 2,
+"n": "Amazon launched its own auction site."
+},
+{
+"d": "hard",
+"s": [
+"Amazon bought LOVEFiLM in 2001.",
+"Amazon bought UK firm LOVEFiLM in 2011.",
+"LOVEFiLM rented DVDs by post."
+],
+"lie": 0,
+"n": "Amazon bought LOVEFiLM in 2011."
+},
+{
+"d": "hard",
+"s": [
+"Amazon bought Annapurna Labs in 2015.",
+"Annapurna Labs made hiking gear.",
+"Annapurna Labs designs chips and is based in Israel."
+],
+"lie": 1,
+"n": "Annapurna Labs designs chips."
+},
+{
+"d": "hard",
+"s": [
+"Amazon bought Souq.com in 2017.",
+"Souq was based in Dubai.",
+"Souq was a Latin American retailer."
+],
+"lie": 2,
+"n": "Souq was a Middle Eastern retailer."
+},
+{
+"d": "hard",
+"s": [
+"Brazil nuts are harvested from small Amazon bushes.",
+"Most Brazil nuts come from wild trees in the Amazon forest.",
+"Agoutis can crack open Brazil nut pods."
+],
+"lie": 0,
+"n": "Brazil nuts come from tall trees."
+}
+]
