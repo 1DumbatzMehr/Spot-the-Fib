@@ -1,8 +1,10 @@
-[
+﻿[
   {"name": "Pool 1: Science and nature", "file": "pool-01.json"},
   {"name": "Pool 2: History and geography", "file": "pool-02.json"},
   {"name": "Pool 3: Food and culture", "file": "pool-03.json"},
   {"name": "Pool 4: Animals, space and the body", "file": "pool-04.json"},
   {"name": "Pool 5: Sports, movies and tech", "file": "pool-05.json"},
-  {"name": "Pool 6: Funny and weird", "file": "pool-06.json"}
+  {"name": "Pool 6: Funny and weird", "file": "pool-06.json"},
+  {"name": "Pool 7: Amazon (public facts)", "file": "pool-07.json"}
 ]
+
