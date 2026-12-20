@@ -76,13 +76,35 @@ function buildHostLobby() {
   const link = location.origin + location.pathname + '?code=' + code;
   $('l-link').value = link;
   const box = $('l-pools'); box.textContent = '';
-  pools.forEach((p, i) => {
-    const l = document.createElement('label'); l.className = 'pool';
-    const c = document.createElement('input'); c.type = 'checkbox'; c.checked = true; c.dataset.i = i;
-    l.append(c, document.createTextNode(p.name));
-    box.append(l);
-  });
+  pools.forEach((p, i) => addPoolBox(p, i));
   setHostBar();
+}
+function addPoolBox(p, i) {
+  const l = document.createElement('label'); l.className = 'pool';
+  const c = document.createElement('input'); c.type = 'checkbox'; c.checked = true; c.dataset.i = i;
+  l.append(c, document.createTextNode(p.name));
+  $('l-pools').append(l);
+}
+function loadLocalPool(ev) {
+  const f = ev.target.files[0], msg = $('l-file-msg');
+  if (!f) return;
+  const rd = new FileReader();
+  rd.onload = () => {
+    try {
+      const data = JSON.parse(rd.result);
+      if (!Array.isArray(data) || !data.length) throw new Error('empty');
+      data.forEach(r => {
+        if (!Array.isArray(r.s) || r.s.length !== 3 || ![0, 1, 2].includes(r.lie)) throw new Error('bad round');
+        if (!['easy', 'medium', 'hard'].includes(r.d)) r.d = 'medium';
+        r.n = r.n || '';
+      });
+      pools.push({ name: 'Your file: ' + f.name + ' (' + data.length + ' rounds)', file: 'local:' + f.name, data });
+      addPoolBox(pools[pools.length - 1], pools.length - 1);
+      msg.style.color = ''; msg.textContent = '';
+    } catch (e) { msg.textContent = 'That file does not look right. Use the format in POOL_SPEC.md.'; }
+    ev.target.value = '';
+  };
+  rd.readAsText(f);
 }
 
 function onGuest(conn) {
@@ -137,7 +159,7 @@ async function buildDeck() {
   const seen = new Set(JSON.parse(localStorage.getItem('fib-seen') || '[]'));
   let all = [];
   for (const p of picked) {
-    const rounds = await (await fetch('pools/' + p.file, { cache: 'no-store' })).json();
+    const rounds = p.data || await (await fetch('pools/' + p.file, { cache: 'no-store' })).json();
     rounds.forEach((r, i) => all.push({ ...r, key: p.file + '#' + i }));
   }
   let fresh = all.filter(r => !seen.has(r.key));
@@ -371,6 +393,7 @@ function renderEnd(m) {
 $('b-join').onclick = () => { unlockAudio(); joinGame(); };
 $('b-host').onclick = () => { unlockAudio(); startHosting(); };
 $('r-submit').onclick = submitAnswer;
+$('l-file').onchange = loadLocalPool;
 $('snd').onclick = () => { soundOn = !soundOn; unlockAudio(); $('snd').textContent = soundOn ? 'Sound: on' : 'Sound: off'; };
 $('hb-main').onclick = hostMain;
 $('hb-end').onclick = endGame;
