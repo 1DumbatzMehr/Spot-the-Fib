@@ -47,3 +47,4 @@ th{color:var(--orange)}tr.me td{color:var(--sky);font-weight:700}
 #hb-info{color:var(--mute);font-size:14px}
 .pool{display:block;margin:6px 0}.pool input{width:auto;margin-right:8px}
 @media(max-width:500px){h1{font-size:23px}.opt{font-size:16px}.code{font-size:36px}}
+#r-submit{width:100%;margin-top:14px;font-size:18px}

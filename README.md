@@ -1,7 +1,7 @@
 # Spot the Fib
 
 Up to 20 players. Three facts, one is untrue. Click it.
-Right: +10. Fastest right answer: +20. Wrong: -5. No answer: 0. 30 seconds per round. Players can change their answer until time is up. The fastest bonus goes to the earliest final right answer. The host can click "Show answer now" to end a round early.
+Right: +10. Fastest right answer: +20. Wrong: -5. No answer: 0. 25 seconds per round. Players pick a fact, then click "Submit answer" (no changes after that). The round ends when everyone has submitted, or at 0 seconds (a pick that was not submitted counts as no answer). In the last 10 seconds a funny falling countdown sound plays. Use the "Sound" button to mute it.
 
 ## Play
 1. Host opens the site, types a name, clicks "Create game".
@@ -24,3 +24,4 @@ The host's browser tab runs the game. Keep it open.
 
 Used facts are remembered in the host's browser, so each new game gets new facts.
 When every fact is used, the pool starts over.
+

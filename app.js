@@ -4,7 +4,7 @@
 
 const PREFIX = 'spot-the-fib-';
 const MAX_PLAYERS = 20;
-const ROUND_SECS = 30;
+const ROUND_SECS = 25;
 const PTS_RIGHT = 10, PTS_FASTEST = 20, PTS_WRONG = -5;
 const $ = id => document.getElementById(id);
 const VIEWS = ['home', 'lobby', 'round', 'wait', 'end'];
@@ -13,6 +13,7 @@ let peer = null, hostConn = null, isHost = false, myName = '', code = '';
 let players = new Map();          // host only: name -> player
 let phase = 'lobby';              // host only: lobby | round | reveal | ended
 let deck = [], cur = null, roundNo = 0, timer = null, deadline = 0, roundMsg = null;
+let sel = null, lastSec = 99;
 let pools = [], myChoice = null, tick = null, clientDeadline = 0, lastReveal = null;
 
 function show(v) {
@@ -169,7 +170,7 @@ function nextRound() {
 }
 
 function handleAnswer(p, i) {
-  if (phase !== 'round' || p.choice === i || ![0, 1, 2].includes(i)) return;
+  if (phase !== 'round' || p.choice !== null || ![0, 1, 2].includes(i)) return;
   p.choice = i; p.at = Date.now();
   checkAllAnswered();
 }
@@ -178,6 +179,7 @@ function checkAllAnswered() {
   const live = [...players.values()].filter(p => p.connected);
   const done = live.filter(p => p.choice !== null).length;
   $('hb-info').textContent = 'Round ' + roundNo + ': ' + done + '/' + live.length + ' answered';
+  if (live.length && done === live.length) doReveal();
 }
 
 function doReveal() {
@@ -263,31 +265,74 @@ function renderRound(m) {
   const box = $('r-opts'); box.textContent = '';
   m.s.forEach((txt, i) => {
     const b = document.createElement('button'); b.className = 'opt'; b.textContent = txt;
-    if (i === myChoice) b.classList.add('mine');
+    if (i === myChoice) { b.classList.add('mine'); b.disabled = true; }
     b.onclick = () => pick(i);
     box.append(b);
   });
-  if (myChoice !== null) $('r-status').textContent = 'Answer saved. You can still change it.';
+  sel = myChoice; lastSec = 99;
+  const sb = $('r-submit'); sb.classList.remove('hidden'); sb.disabled = sel === null || myChoice !== null;
+  if (myChoice !== null) $('r-status').textContent = 'Submitted. Waiting for others...';
   clientDeadline = Date.now() + m.secs * 1000;
   clearInterval(tick); tick = setInterval(updateTimer, 100); updateTimer();
   show('round');
 }
 function updateTimer() {
   const left = Math.max(0, clientDeadline - Date.now());
-  $('r-time').textContent = Math.ceil(left / 1000) + 's';
+  const sec = Math.ceil(left / 1000);
+  $('r-time').textContent = sec + 's';
   $('r-bar').style.width = (left / (ROUND_SECS * 1000) * 100) + '%';
+  if (sec <= 10 && sec >= 1 && sec < lastSec) { lastSec = sec; countdownSound(sec); }
   if (!left) clearInterval(tick);
 }
 function pick(i) {
-  if (myChoice === i) return;
-  myChoice = i;
+  if (myChoice !== null) return;
+  sel = i;
   [...$('r-opts').children].forEach((b, k) => b.classList.toggle('mine', k === i));
-  $('r-status').textContent = 'Answer saved. You can still change it.';
-  if (isHost) handleAnswer(players.get(myName), i); else hostConn.send({ t: 'answer', i });
+  $('r-submit').disabled = false;
+  $('r-status').textContent = 'Click Submit when you are sure.';
+}
+function submitAnswer() {
+  if (sel === null || myChoice !== null) return;
+  myChoice = sel; unlockAudio();
+  [...$('r-opts').children].forEach(b => b.disabled = true);
+  $('r-submit').disabled = true;
+  $('r-status').textContent = 'Submitted. Waiting for others...';
+  if (isHost) handleAnswer(players.get(myName), myChoice); else hostConn.send({ t: 'answer', i: myChoice });
+}
+
+/* ---------- funny descending countdown sound (last 10 seconds) ---------- */
+let audio = null, soundOn = true;
+function unlockAudio() {
+  try {
+    if (!audio) audio = new (window.AudioContext || window.webkitAudioContext)();
+    if (audio.state === 'suspended') audio.resume();
+  } catch (e) { /* no sound available */ }
+}
+function countdownSound(sec) {            // sec 10 ... 1: each tick lower, with a wobbly "boing" slide
+  if (!soundOn || !audio) return;
+  const t = audio.currentTime, base = 200 + sec * 80;          // 1000 Hz at 10s, 280 Hz at 1s
+  const o = audio.createOscillator(), g = audio.createGain();
+  o.type = sec <= 3 ? 'sawtooth' : 'triangle';
+  o.frequency.setValueAtTime(base * 1.25, t);
+  o.frequency.exponentialRampToValueAtTime(base * 0.7, t + 0.28);
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(0.25, t + 0.02);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + 0.32);
+  o.connect(g); g.connect(audio.destination); o.start(t); o.stop(t + 0.35);
+  if (sec === 1) {                          // sad trombone finish
+    [0.4, 0.75].forEach((d, k) => {
+      const o2 = audio.createOscillator(), g2 = audio.createGain();
+      o2.type = 'sawtooth'; o2.frequency.setValueAtTime(220 - k * 40, t + d);
+      o2.frequency.exponentialRampToValueAtTime(150 - k * 30, t + d + 0.32);
+      g2.gain.setValueAtTime(0.0001, t + d); g2.gain.exponentialRampToValueAtTime(0.2, t + d + 0.03);
+      g2.gain.exponentialRampToValueAtTime(0.0001, t + d + 0.34);
+      o2.connect(g2); g2.connect(audio.destination); o2.start(t + d); o2.stop(t + d + 0.36);
+    });
+  }
 }
 
 function renderReveal(m) {
-  phaseView = 'reveal'; clearInterval(tick);
+  phaseView = 'reveal'; clearInterval(tick); $('r-submit').classList.add('hidden');
   $('r-bar').style.width = '0%'; $('r-time').textContent = '';
   $('r-title').textContent = 'The untrue fact is highlighted';
   const box = $('r-opts'); box.textContent = '';
@@ -323,8 +368,10 @@ function renderEnd(m) {
 }
 
 /* ---------- wire up ---------- */
-$('b-join').onclick = joinGame;
-$('b-host').onclick = startHosting;
+$('b-join').onclick = () => { unlockAudio(); joinGame(); };
+$('b-host').onclick = () => { unlockAudio(); startHosting(); };
+$('r-submit').onclick = submitAnswer;
+$('snd').onclick = () => { soundOn = !soundOn; unlockAudio(); $('snd').textContent = soundOn ? 'Sound: on' : 'Sound: off'; };
 $('hb-main').onclick = hostMain;
 $('hb-end').onclick = endGame;
 $('b-again').onclick = () => location.href = location.pathname;
