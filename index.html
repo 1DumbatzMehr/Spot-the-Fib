@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spot the Fib</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><span class="logo">Spot the <b>Fib</b></span><span id="who"></span></header>
+<main>
+
+<section id="v-home" class="view">
+  <h1>Which fact is the fib?</h1>
+  <p class="sub">Three facts. One is untrue. Click it.</p>
+  <div class="card">
+    <h2>Join a game</h2>
+    <input id="j-name" placeholder="Your name" maxlength="16" autocomplete="off">
+    <input id="j-code" placeholder="Game code" maxlength="4" autocomplete="off" style="text-transform:uppercase">
+    <button id="b-join" class="btn">Join</button>
+    <p id="j-err" class="err"></p>
+  </div>
+  <div class="card">
+    <h2>Host a game</h2>
+    <input id="h-name" placeholder="Your name" maxlength="16" autocomplete="off">
+    <button id="b-host" class="btn alt">Create game</button>
+    <p id="h-err" class="err"></p>
+  </div>
+</section>
+
+<section id="v-lobby" class="view hidden">
+  <h1 id="l-title">Waiting for players</h1>
+  <div id="l-host" class="card hidden">
+    <p>Game code</p>
+    <div id="l-code" class="code"></div>
+    <p>Link to share</p>
+    <input id="l-link" readonly>
+    <button id="b-copy" class="btn small">Copy link</button>
+    <h2>Fact pools</h2>
+    <div id="l-pools"></div>
+  </div>
+  <div class="card"><h2>Players (<span id="l-count">0</span>/20)</h2><ul id="l-list" class="chips"></ul></div>
+  <p id="l-wait" class="sub hidden">The host will start soon.</p>
+</section>
+
+<section id="v-round" class="view hidden">
+  <div class="meta"><span id="r-num"></span><span id="r-diff" class="badge"></span><span id="r-time"></span></div>
+  <div class="bar"><div id="r-bar"></div></div>
+  <h1 id="r-title">Click the untrue fact</h1>
+  <div id="r-opts" class="opts"></div>
+  <p id="r-status" class="sub"></p>
+</section>
+
+<section id="v-wait" class="view hidden">
+  <h1>Next round soon</h1>
+  <p class="sub">Hold on.</p>
+</section>
+
+<section id="v-end" class="view hidden">
+  <h1>Game over</h1>
+  <div class="card"><table id="e-table"><thead><tr><th>Rank</th><th>Player</th><th>Points</th></tr></thead><tbody></tbody></table></div>
+  <button id="b-again" class="btn">Back to start</button>
+</section>
+
+</main>
+
+<div id="top3" class="top3 hidden"></div>
+
+<div id="hostbar" class="hostbar hidden">
+  <span id="hb-info"></span>
+  <button id="hb-main" class="btn small">Start</button>
+  <button id="hb-end" class="btn small ghost">End game</button>
+</div>
+
+<script src="vendor/peerjs.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

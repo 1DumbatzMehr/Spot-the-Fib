@@ -1,0 +1,1002 @@
+[
+{
+"d": "easy",
+"s": [
+"Paella is a traditional dish from Portugal.",
+"Pizza is a famous dish that comes from Italy.",
+"Tacos are a classic food of Mexico."
+],
+"lie": 0,
+"n": "Paella comes from Valencia, Spain."
+},
+{
+"d": "easy",
+"s": [
+"Sushi is a Japanese dish built around vinegared rice.",
+"Haggis is the national dish of Wales.",
+"Kimchi is a Korean dish of fermented vegetables."
+],
+"lie": 1,
+"n": "Haggis is the national dish of Scotland."
+},
+{
+"d": "easy",
+"s": [
+"Champagne is a sparkling wine from France.",
+"Tequila is made from the agave plant.",
+"Sake is brewed by fermenting potatoes."
+],
+"lie": 2,
+"n": "Sake is brewed from rice."
+},
+{
+"d": "easy",
+"s": [
+"Maple syrup is made from the sap of pine trees.",
+"Chocolate is made from cacao beans.",
+"Parmesan is a famous hard cheese from Italy."
+],
+"lie": 0,
+"n": "Maple syrup is made from maple tree sap."
+},
+{
+"d": "easy",
+"s": [
+"Spanish is the main language of Mexico.",
+"The official language of Iran is Arabic.",
+"Portuguese is the official language of Brazil."
+],
+"lie": 1,
+"n": "Iran's official language is Persian, also called Farsi."
+},
+{
+"d": "easy",
+"s": [
+"Mandarin Chinese has more native speakers than English.",
+"Hindi is written in the Devanagari script.",
+"Russian is written in the Greek alphabet."
+],
+"lie": 2,
+"n": "Russian is written in the Cyrillic alphabet."
+},
+{
+"d": "easy",
+"s": [
+"Holi, the festival of colors, is celebrated mainly in Japan.",
+"Oktoberfest is a huge beer festival held in Munich.",
+"Diwali is the Hindu festival of lights."
+],
+"lie": 0,
+"n": "Holi is celebrated mainly in India and Nepal."
+},
+{
+"d": "easy",
+"s": [
+"Children in China traditionally receive red envelopes with money at Lunar New Year.",
+"US Thanksgiving is celebrated in July.",
+"Mardi Gras is famously celebrated in New Orleans."
+],
+"lie": 1,
+"n": "US Thanksgiving falls in November."
+},
+{
+"d": "easy",
+"s": [
+"The Day of the Dead is a Mexican holiday honoring ancestors.",
+"Carnival in Rio de Janeiro features large samba parades.",
+"Bastille Day is the national day of Spain."
+],
+"lie": 2,
+"n": "Bastille Day, 14 July, is the national day of France."
+},
+{
+"d": "easy",
+"s": [
+"The holy city of Mecca is in Egypt.",
+"Hinduism began in India.",
+"Buddhism is based on the teachings of Siddhartha Gautama."
+],
+"lie": 0,
+"n": "Mecca is in Saudi Arabia."
+},
+{
+"d": "easy",
+"s": [
+"Christmas celebrates the birth of Jesus in Christian tradition.",
+"The Torah is the holy book of Islam.",
+"Ramadan is a month of daytime fasting for Muslims."
+],
+"lie": 1,
+"n": "The Torah is Jewish scripture; Islam's holy book is the Quran."
+},
+{
+"d": "easy",
+"s": [
+"Hanukkah is celebrated for eight nights.",
+"Vatican City is the home of the Pope.",
+"Shinto is a native religion of China."
+],
+"lie": 2,
+"n": "Shinto is the native religion of Japan."
+},
+{
+"d": "easy",
+"s": [
+"The Scream was painted by Claude Monet.",
+"The Mona Lisa was painted by Leonardo da Vinci.",
+"Vincent van Gogh painted The Starry Night."
+],
+"lie": 0,
+"n": "Edvard Munch painted The Scream."
+},
+{
+"d": "easy",
+"s": [
+"Pablo Picasso was born in Spain.",
+"Frida Kahlo was a famous painter from Argentina.",
+"Michelangelo painted the ceiling of the Sistine Chapel."
+],
+"lie": 1,
+"n": "Frida Kahlo was Mexican."
+},
+{
+"d": "easy",
+"s": [
+"The Louvre museum is in Paris.",
+"The Statue of Liberty was a gift from France to the USA.",
+"The Taj Mahal is in Pakistan."
+],
+"lie": 2,
+"n": "The Taj Mahal is in Agra, India."
+},
+{
+"d": "easy",
+"s": [
+"Johann Sebastian Bach was an Italian composer.",
+"Beethoven kept composing after he went deaf.",
+"Mozart was born in Salzburg."
+],
+"lie": 0,
+"n": "Bach was German."
+},
+{
+"d": "easy",
+"s": [
+"Reggae music began in Jamaica.",
+"Flamenco music and dance come from Italy.",
+"The tango developed around Buenos Aires, Argentina."
+],
+"lie": 1,
+"n": "Flamenco comes from Andalusia, in Spain."
+},
+{
+"d": "easy",
+"s": [
+"Bagpipes are strongly associated with Scotland.",
+"The sitar is a traditional instrument of India.",
+"The didgeridoo is a traditional instrument of Peru."
+],
+"lie": 2,
+"n": "The didgeridoo comes from Aboriginal Australians."
+},
+{
+"d": "easy",
+"s": [
+"Bollywood is the Hindi film industry based in Beijing.",
+"K-pop comes from South Korea.",
+"Samba is a music and dance style tied to Brazil."
+],
+"lie": 0,
+"n": "Bollywood is based in Mumbai, India."
+},
+{
+"d": "easy",
+"s": [
+"A kimono is a traditional Japanese garment.",
+"A dirndl is a traditional dress from Greece.",
+"A sari is a traditional garment worn in India."
+],
+"lie": 1,
+"n": "The dirndl is traditional in Bavaria and Austria."
+},
+{
+"d": "easy",
+"s": [
+"In Japan, people usually take off their shoes before entering a home.",
+"Many Hindus consider cows sacred.",
+"In Japan, leaving a big tip in restaurants is customary."
+],
+"lie": 2,
+"n": "Tipping is not customary in Japanese restaurants."
+},
+{
+"d": "easy",
+"s": [
+"The Maori hongi greeting is a handshake and a kiss on the cheek.",
+"Bowing is a common greeting in Japan.",
+"Namaste is a greeting used in India and Nepal."
+],
+"lie": 0,
+"n": "The hongi is pressing noses together."
+},
+{
+"d": "easy",
+"s": [
+"The croissant is a French pastry.",
+"Gouda cheese comes from Switzerland.",
+"The baguette is a classic French bread."
+],
+"lie": 1,
+"n": "Gouda comes from the Netherlands."
+},
+{
+"d": "easy",
+"s": [
+"Poutine is a dish from Canada.",
+"Pierogi are traditional dumplings from Poland.",
+"Goulash is the national dish of Finland."
+],
+"lie": 2,
+"n": "Goulash is a Hungarian dish."
+},
+{
+"d": "easy",
+"s": [
+"Guacamole is made mainly from tomatoes.",
+"Hummus is made mainly from chickpeas.",
+"Tofu is made from soybeans."
+],
+"lie": 0,
+"n": "Guacamole is made mainly from avocados."
+},
+{
+"d": "easy",
+"s": [
+"The San Fermin festival in Pamplona features the running of the bulls.",
+"La Tomatina, the tomato fight, takes place in Italy.",
+"Songkran is the Thai New Year, known for water fights."
+],
+"lie": 1,
+"n": "La Tomatina takes place in Bunol, Spain."
+},
+{
+"d": "easy",
+"s": [
+"Hogmanay is the Scottish New Year celebration.",
+"Venice's carnival is famous for its masks.",
+"The Notting Hill Carnival is held in Sydney."
+],
+"lie": 2,
+"n": "The Notting Hill Carnival is held in London."
+},
+{
+"d": "easy",
+"s": [
+"Ikebana, the art of flower arranging, comes from Brazil.",
+"Yoga began in ancient India.",
+"Bonsai is the Japanese art of growing miniature trees."
+],
+"lie": 0,
+"n": "Ikebana is a Japanese art."
+},
+{
+"d": "easy",
+"s": [
+"A sauna is a Finnish tradition, and the word is Finnish.",
+"Fondue is a traditional dish of Denmark.",
+"The smorgasbord is a Swedish buffet tradition."
+],
+"lie": 1,
+"n": "Fondue is a traditional Swiss dish."
+},
+{
+"d": "easy",
+"s": [
+"Latin is the ancestor of Spanish, French and Italian.",
+"Swahili is widely spoken in East Africa.",
+"Esperanto was invented in the 1600s."
+],
+"lie": 2,
+"n": "Esperanto was created in 1887 by L. L. Zamenhof."
+},
+{
+"d": "easy",
+"s": [
+"Hebrew is written from left to right.",
+"Korean is written in the Hangul alphabet.",
+"Japanese writing uses kanji characters."
+],
+"lie": 0,
+"n": "Hebrew is written from right to left."
+},
+{
+"d": "easy",
+"s": [
+"Pad thai is a stir-fried noodle dish from Thailand.",
+"Pho is a noodle soup from Korea.",
+"Ramen is a noodle soup popular in Japan."
+],
+"lie": 1,
+"n": "Pho is a noodle soup from Vietnam."
+},
+{
+"d": "easy",
+"s": [
+"Gelato is an Italian frozen dessert.",
+"Baklava is a pastry layered with nuts and syrup.",
+"Churros are a traditional snack from Russia."
+],
+"lie": 2,
+"n": "Churros are a fried dough snack associated with Spain."
+},
+{
+"d": "easy",
+"s": [
+"Feta is traditionally made from camel milk.",
+"Belgium is famous for its waffles.",
+"Feta is a famous cheese from Greece."
+],
+"lie": 0,
+"n": "Feta is traditionally made from sheep's milk, sometimes mixed with goat's."
+},
+{
+"d": "easy",
+"s": [
+"Wine is made from grapes.",
+"Beer is mainly brewed from grapes.",
+"Cider is made from apples."
+],
+"lie": 1,
+"n": "Beer is mainly brewed from grain, usually barley."
+},
+{
+"d": "easy",
+"s": [
+"St Patrick's Day is celebrated in Ireland.",
+"Valentine's Day is on 14 February.",
+"St Patrick's Day falls on 17 April."
+],
+"lie": 2,
+"n": "St Patrick's Day falls on 17 March."
+},
+{
+"d": "easy",
+"s": [
+"Easter celebrates the birth of Jesus.",
+"Eid al-Fitr marks the end of Ramadan.",
+"Passover recalls the Israelites' exodus from Egypt."
+],
+"lie": 0,
+"n": "Easter celebrates the resurrection of Jesus; Christmas marks his birth."
+},
+{
+"d": "easy",
+"s": [
+"Hindus honor Ganesha, a god with an elephant head.",
+"The Pope lives in Spain.",
+"Many Hindus consider the Ganges river sacred."
+],
+"lie": 1,
+"n": "The Pope lives in Vatican City."
+},
+{
+"d": "easy",
+"s": [
+"A violin has four strings.",
+"A standard piano has 88 keys.",
+"A standard guitar has eight strings."
+],
+"lie": 2,
+"n": "A standard guitar has six strings."
+},
+{
+"d": "easy",
+"s": [
+"Rodin's The Thinker is a painting on canvas.",
+"The Terracotta Army was buried with Qin Shi Huang, China's first emperor.",
+"The Great Wave off Kanagawa is by Hokusai."
+],
+"lie": 0,
+"n": "The Thinker is a bronze sculpture."
+},
+{
+"d": "medium",
+"s": [
+"Vegemite is an Australian spread made from yeast extract.",
+"Nutella was invented in France.",
+"Marmite is a yeast-extract spread from Britain."
+],
+"lie": 1,
+"n": "Nutella was invented in Italy."
+},
+{
+"d": "medium",
+"s": [
+"Saffron comes from the crocus flower.",
+"Vanilla comes from an orchid.",
+"Cinnamon is made from a root."
+],
+"lie": 2,
+"n": "Cinnamon is made from the inner bark of a tree."
+},
+{
+"d": "medium",
+"s": [
+"Couscous is a traditional staple of Chile.",
+"Injera is a sourdough flatbread central to Ethiopian cuisine.",
+"Jollof rice is a popular dish in West Africa."
+],
+"lie": 0,
+"n": "Couscous is a traditional staple of North Africa."
+},
+{
+"d": "medium",
+"s": [
+"Peking duck is a famous dish from Beijing.",
+"Bibimbap is a Japanese rice dish.",
+"Dim sum is closely tied to Cantonese cuisine."
+],
+"lie": 1,
+"n": "Bibimbap is a Korean rice dish."
+},
+{
+"d": "medium",
+"s": [
+"Gazpacho is a cold tomato soup from Spain.",
+"Borscht is a beet soup common in Ukraine and Eastern Europe.",
+"Tom yum is a traditional soup from Indonesia."
+],
+"lie": 2,
+"n": "Tom yum is a traditional soup from Thailand."
+},
+{
+"d": "medium",
+"s": [
+"Yerba mate is brewed from coffee plant leaves.",
+"Yerba mate is a popular drink in Argentina and Uruguay.",
+"Chanoyu is the Japanese tea ceremony."
+],
+"lie": 0,
+"n": "Yerba mate is brewed from leaves of a holly, Ilex paraguariensis."
+},
+{
+"d": "medium",
+"s": [
+"Lassi is a yogurt drink from India.",
+"Kefir originated in Scandinavia.",
+"Ayran is a salted yogurt drink from Turkey."
+],
+"lie": 1,
+"n": "Kefir originated in the Caucasus."
+},
+{
+"d": "medium",
+"s": [
+"Grappa is an Italian spirit made from grape pomace.",
+"Vodka is strongly associated with Russia and Poland.",
+"Ouzo is a Greek spirit flavored with cinnamon."
+],
+"lie": 2,
+"n": "Ouzo is a Greek spirit flavored with aniseed."
+},
+{
+"d": "medium",
+"s": [
+"Scotch whisky must be aged at least one year.",
+"Guinness stout is brewed in Dublin at St James's Gate.",
+"Pilsner beer is named after the Czech city of Plzen."
+],
+"lie": 0,
+"n": "Scotch whisky must be aged at least three years."
+},
+{
+"d": "medium",
+"s": [
+"Basque is a language isolate unrelated to its neighbors.",
+"Hungarian is a Slavic language.",
+"Icelandic is very close to Old Norse."
+],
+"lie": 1,
+"n": "Hungarian is Uralic, distantly related to Finnish."
+},
+{
+"d": "medium",
+"s": [
+"Papua New Guinea has over 800 languages.",
+"Hawaiian has 13 letters in its alphabet.",
+"Hawaiian has 26 letters in its alphabet."
+],
+"lie": 2,
+"n": "The Hawaiian alphabet has 13 letters."
+},
+{
+"d": "medium",
+"s": [
+"The word kindergarten comes from Dutch.",
+"The word tsunami comes from Japanese.",
+"The word robot comes from the Czech word robota."
+],
+"lie": 0,
+"n": "Kindergarten comes from German."
+},
+{
+"d": "medium",
+"s": [
+"Belgium has three official languages: Dutch, French and German.",
+"Switzerland has only two national languages.",
+"Canada's federal government is officially bilingual in English and French."
+],
+"lie": 1,
+"n": "Switzerland has four national languages."
+},
+{
+"d": "medium",
+"s": [
+"Sequoyah created the Cherokee syllabary.",
+"Mandarin is a tonal language with four main tones.",
+"Sequoyah created the Cherokee syllabary in the 1920s."
+],
+"lie": 2,
+"n": "Sequoyah created it in the 1820s."
+},
+{
+"d": "medium",
+"s": [
+"Hanami is the Japanese custom of viewing autumn leaves.",
+"Obon is a Japanese festival honoring ancestors' spirits.",
+"On Setsubun in Japan, people throw roasted beans."
+],
+"lie": 0,
+"n": "Hanami is viewing cherry blossoms."
+},
+{
+"d": "medium",
+"s": [
+"Up Helly Aa is a fire festival held in Shetland.",
+"France's Fete de la Musique takes place on 21 December.",
+"Inti Raymi is an Inca sun festival in Cusco, Peru."
+],
+"lie": 1,
+"n": "The Fete de la Musique takes place on 21 June."
+},
+{
+"d": "medium",
+"s": [
+"Sinterklaas is celebrated in the Netherlands around 5 December.",
+"Many Japanese families eat fried chicken at Christmas.",
+"Icelandic folklore has seven Yule Lads."
+],
+"lie": 2,
+"n": "Icelandic folklore has thirteen Yule Lads."
+},
+{
+"d": "medium",
+"s": [
+"Tet is the Vietnamese New Year.",
+"Nowruz is the Persian New Year, at the spring equinox.",
+"Rosh Hashanah is the Jewish New Year."
+],
+"lie": 0,
+"n": "Nowruz is celebrated at the spring equinox, not winter solstice."
+},
+{
+"d": "medium",
+"s": [
+"Hajj is a pilgrimage to Mecca.",
+"Islam has seven pillars.",
+"Muslims pray facing toward Mecca."
+],
+"lie": 1,
+"n": "Islam has five pillars."
+},
+{
+"d": "medium",
+"s": [
+"The Buddha attained enlightenment at Bodh Gaya, India.",
+"Zen is the Japanese name for Chan Buddhism from China.",
+"Siddhartha Gautama was born in Japan."
+],
+"lie": 2,
+"n": "Siddhartha Gautama was born in Lumbini, in present-day Nepal."
+},
+{
+"d": "medium",
+"s": [
+"The Golden Temple is in Delhi.",
+"The Golden Temple is in Amritsar.",
+"Sikhism was founded by Guru Nanak."
+],
+"lie": 0,
+"n": "The Golden Temple is in Amritsar, Punjab."
+},
+{
+"d": "medium",
+"s": [
+"Shinto shrines are marked by torii gates.",
+"Angkor Wat is in Thailand.",
+"Angkor Wat was originally built as a Hindu temple."
+],
+"lie": 1,
+"n": "Angkor Wat is in Cambodia."
+},
+{
+"d": "medium",
+"s": [
+"The Last Supper by Leonardo is painted on a wall in Milan.",
+"Rembrandt was a Dutch painter.",
+"Salvador Dali was a surrealist from Portugal."
+],
+"lie": 2,
+"n": "Dali was from Catalonia, Spain."
+},
+{
+"d": "medium",
+"s": [
+"Gustav Klimt was a Swiss painter.",
+"Vermeer painted Girl with a Pearl Earring.",
+"Klimt used gold leaf in The Kiss."
+],
+"lie": 0,
+"n": "Klimt was Austrian."
+},
+{
+"d": "medium",
+"s": [
+"Delftware is blue-and-white pottery from the Netherlands.",
+"Murano glass is made near Prague.",
+"Matryoshka are Russian nesting dolls."
+],
+"lie": 1,
+"n": "Murano glass is made in Venice."
+},
+{
+"d": "medium",
+"s": [
+"The kora is a West African harp-lute.",
+"Mariachi music comes from Mexico.",
+"Gamelan is a traditional orchestra from Thailand."
+],
+"lie": 2,
+"n": "Gamelan comes from Indonesia, notably Java and Bali."
+},
+{
+"d": "medium",
+"s": [
+"Fado is a traditional music style of Greece.",
+"Yodeling is a tradition in the Alps.",
+"Tuva is known for throat singing."
+],
+"lie": 0,
+"n": "Fado is from Portugal."
+},
+{
+"d": "medium",
+"s": [
+"La Scala opera house is in Milan.",
+"The Blue Danube waltz was composed by Mozart.",
+"Stradivari violins were made in Cremona."
+],
+"lie": 1,
+"n": "Johann Strauss II composed The Blue Danube."
+},
+{
+"d": "medium",
+"s": [
+"Noh theatre uses masks.",
+"Peking opera is a Chinese art form.",
+"Kabuki traditionally has an all-female cast."
+],
+"lie": 2,
+"n": "Kabuki traditionally has an all-male cast."
+},
+{
+"d": "medium",
+"s": [
+"In Thailand, patting a child's head is polite.",
+"In Bulgaria, nodding the head can mean no.",
+"In Japan, standing chopsticks upright in rice recalls funeral rites and is rude."
+],
+"lie": 0,
+"n": "In Thailand, the head is sacred and touching it is rude."
+},
+{
+"d": "medium",
+"s": [
+"In Russia, bringing an odd number of flowers is customary.",
+"In Germany, avoiding eye contact when clinking glasses is polite.",
+"Sumo wrestlers throw salt into the ring to purify it."
+],
+"lie": 1,
+"n": "In Germany, eye contact is expected when clinking glasses."
+},
+{
+"d": "medium",
+"s": [
+"Camembert comes from Normandy.",
+"Gruyere is a Swiss cheese.",
+"Roquefort is made from cow's milk."
+],
+"lie": 2,
+"n": "Roquefort is made from sheep's milk."
+},
+{
+"d": "medium",
+"s": [
+"Sachertorte is a famous cake from Switzerland.",
+"The pavlova dessert is named after ballerina Anna Pavlova.",
+"Tiramisu means pick me up in Italian."
+],
+"lie": 0,
+"n": "Sachertorte is from Vienna, Austria."
+},
+{
+"d": "medium",
+"s": [
+"Potatoes were first domesticated in the Andes.",
+"Chili peppers were first grown in India.",
+"Tomatoes are native to the Americas."
+],
+"lie": 1,
+"n": "Chili peppers originated in the Americas."
+},
+{
+"d": "medium",
+"s": [
+"The Aztecs drank chocolate.",
+"Tea was first cultivated in China.",
+"Coffee is native to Colombia."
+],
+"lie": 2,
+"n": "Coffee is native to Ethiopia."
+},
+{
+"d": "hard",
+"s": [
+"Hakarl is Icelandic fermented tuna.",
+"Surstromming is Swedish fermented herring.",
+"Casu marzu is a Sardinian cheese with live insect larvae."
+],
+"lie": 0,
+"n": "Hakarl is made from fermented Greenland shark."
+},
+{
+"d": "hard",
+"s": [
+"Worcestershire sauce contains anchovies.",
+"Caesar salad was named after Julius Caesar.",
+"Fortune cookies are not a traditional Chinese food."
+],
+"lie": 1,
+"n": "Caesar salad is named after chef Caesar Cardini, in Tijuana."
+},
+{
+"d": "hard",
+"s": [
+"The kiwi fruit was once called the Chinese gooseberry.",
+"Bubble tea comes from Taiwan.",
+"Hawaiian pizza was invented in Honolulu."
+],
+"lie": 2,
+"n": "Hawaiian pizza was invented in Ontario, Canada, in the 1960s."
+},
+{
+"d": "hard",
+"s": [
+"Georgian qvevri are oak barrels stored above ground.",
+"Baijiu is a Chinese spirit typically distilled from sorghum.",
+"Georgian winemakers use clay qvevri vessels buried underground."
+],
+"lie": 0,
+"n": "Qvevri are clay jars buried in the ground."
+},
+{
+"d": "hard",
+"s": [
+"Lambic beer is made with spontaneous fermentation in Belgium.",
+"Kvass is a Slavic drink fermented from rice.",
+"Pulque is a Mexican drink fermented from agave sap."
+],
+"lie": 1,
+"n": "Kvass is traditionally fermented from rye bread."
+},
+{
+"d": "hard",
+"s": [
+"Xhosa uses click consonants.",
+"Tok Pisin is an official language of Papua New Guinea.",
+"Swahili uses click consonants."
+],
+"lie": 2,
+"n": "Swahili has no click consonants."
+},
+{
+"d": "hard",
+"s": [
+"Turkish has three grammatical genders.",
+"Finnish uses one pronoun, han, for both he and she.",
+"Hungarians traditionally put the family name first."
+],
+"lie": 0,
+"n": "Turkish has no grammatical gender."
+},
+{
+"d": "hard",
+"s": [
+"Armenian has its own alphabet, made by Mesrop Mashtots.",
+"Georgian is written in the Cyrillic alphabet.",
+"Albanian forms its own branch of the Indo-European family."
+],
+"lie": 1,
+"n": "Georgian has its own script, Mkhedruli."
+},
+{
+"d": "hard",
+"s": [
+"Hangul's consonant shapes imitate the speech organs.",
+"Hangul was published in 1446.",
+"Hangul was invented by Chinese scholars in the 1700s."
+],
+"lie": 2,
+"n": "Hangul was created under King Sejong in the 1440s."
+},
+{
+"d": "hard",
+"s": [
+"The Cooper's Hill cheese rolling takes place in Scotland.",
+"Finland hosts the Wife Carrying World Championships.",
+"Thailand's Loy Krathong floats decorated baskets on rivers."
+],
+"lie": 0,
+"n": "Cooper's Hill is in Gloucestershire, England."
+},
+{
+"d": "hard",
+"s": [
+"Mongolia's Naadam festival has wrestling, horse racing and archery.",
+"Kyoto's Gion Matsuri takes place in December.",
+"Kyoto's Gion Matsuri takes place in July."
+],
+"lie": 1,
+"n": "Gion Matsuri is held in July."
+},
+{
+"d": "hard",
+"s": [
+"The Dragon Boat Festival commemorates the poet Qu Yuan.",
+"Qingming is a Chinese tomb-sweeping festival.",
+"The Dragon Boat Festival is marked by eating mooncakes."
+],
+"lie": 2,
+"n": "Mooncakes are for Mid-Autumn; Dragon Boat has zongzi."
+},
+{
+"d": "hard",
+"s": [
+"The Zoroastrian holy text is the Vedas.",
+"Parsis in India are Zoroastrian.",
+"Fire is a sacred symbol in Zoroastrianism."
+],
+"lie": 0,
+"n": "The Zoroastrian holy text is the Avesta."
+},
+{
+"d": "hard",
+"s": [
+"Jainism stresses ahimsa, or nonviolence.",
+"Jainism was founded by Guru Nanak.",
+"Some Jain monks sweep the path to avoid stepping on insects."
+],
+"lie": 1,
+"n": "Guru Nanak founded Sikhism, not Jainism."
+},
+{
+"d": "hard",
+"s": [
+"Rumi was a 13th-century Persian poet.",
+"The Mevlevi order is known for whirling dervishes.",
+"The Mevlevi order originated in Morocco."
+],
+"lie": 2,
+"n": "The Mevlevi order originated in Konya, now in Turkey."
+},
+{
+"d": "hard",
+"s": [
+"Rastafari began in Haiti.",
+"The Rastafari movement began in Jamaica in the 1930s.",
+"Rastafari revere Ethiopian emperor Haile Selassie."
+],
+"lie": 0,
+"n": "Rastafari began in Jamaica."
+},
+{
+"d": "hard",
+"s": [
+"Kintsugi repairs broken pottery with gold lacquer.",
+"Tibetan sand mandalas are preserved for centuries.",
+"Rangoli is a floor art made at Indian festivals."
+],
+"lie": 1,
+"n": "Tibetan sand mandalas are swept away after completion."
+},
+{
+"d": "hard",
+"s": [
+"The Lascaux cave paintings are in France.",
+"Chauvet cave in France contains very old paintings.",
+"The Altamira cave paintings are in Italy."
+],
+"lie": 2,
+"n": "The Altamira cave paintings are in Spain."
+},
+{
+"d": "hard",
+"s": [
+"The Bayeux Tapestry is a woven tapestry.",
+"The Bayeux Tapestry depicts the Norman conquest of England.",
+"The Bayeux Tapestry is about 70 meters long."
+],
+"lie": 0,
+"n": "The Bayeux Tapestry is an embroidered cloth."
+},
+{
+"d": "hard",
+"s": [
+"Gregorian chant is named after Pope Gregory I.",
+"The theremin is played by pressing keys.",
+"The theremin was invented by the Russian Leon Theremin."
+],
+"lie": 1,
+"n": "The theremin is played without touching it."
+},
+{
+"d": "hard",
+"s": [
+"A raga is a melodic framework in Indian classical music.",
+"Hindustani classical music is mainly from northern India.",
+"Carnatic classical music is mainly from northern India."
+],
+"lie": 2,
+"n": "Carnatic music is mainly from southern India."
+},
+{
+"d": "hard",
+"s": [
+"The ukulele was brought to Hawaii by Spanish sailors in the 1700s.",
+"The ukulele arrived in Hawaii with Portuguese immigrants in 1879.",
+"The ukulele descends from a Portuguese instrument, the machete."
+],
+"lie": 0,
+"n": "Portuguese immigrants brought it in 1879."
+},
+{
+"d": "hard",
+"s": [
+"In China, giving a clock as a gift is taboo.",
+"In Ethiopia, the gursha, feeding someone by hand, is an insult.",
+"In Japan, slurping noodles is acceptable."
+],
+"lie": 1,
+"n": "The gursha is a gesture of friendship."
+},
+{
+"d": "hard",
+"s": [
+"The haka is a traditional Maori performance.",
+"Ka Mate was composed by Te Rauparaha.",
+"The haka is performed only by women."
+],
+"lie": 2,
+"n": "The haka is performed by men and women."
+},
+{
+"d": "hard",
+"s": [
+"Welsh is a Germanic language.",
+"The Welsh name for Wales is Cymru.",
+"Irish is the first official language of Ireland."
+],
+"lie": 0,
+"n": "Welsh is a Celtic language."
+}
+]

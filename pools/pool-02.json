@@ -1,0 +1,1002 @@
+[
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Ethiopian calendar has thirteen months.",
+                  "Ethiopian calendar years run several years behind the Gregorian ones.",
+                  "The Ethiopian calendar runs ahead of the Gregorian one."
+              ],
+        "lie":  2,
+        "n":  "It runs about seven to eight years behind."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Chichen Itza is a Maya city in Mexico.",
+                  "Chichen Itza was built by the Incas.",
+                  "Chichen Itza has a stepped pyramid called El Castillo."
+              ],
+        "lie":  1,
+        "n":  "The Maya built Chichen Itza."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Hagia Sophia is in Istanbul.",
+                  "The Hagia Sophia was built by the Ottomans.",
+                  "The Hagia Sophia was completed in 537 under Justinian."
+              ],
+        "lie":  1,
+        "n":  "It was built under Emperor Justinian."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Mount Everest is part of the Alps.",
+                  "Mount Everest is the highest mountain above sea level.",
+                  "Mount Everest lies on the border of Nepal and Tibet."
+              ],
+        "lie":  0,
+        "n":  "Everest is in the Himalayas, not the Alps."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The ancient Olympics were held at Olympia.",
+                  "The ancient Olympics were held every two years.",
+                  "The ancient Olympics were held every four years."
+              ],
+        "lie":  1,
+        "n":  "They were held every four years."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Big Diomede and Little Diomede are about 4 km apart.",
+                  "Big Diomede belongs to Russia.",
+                  "Little Diomede belongs to Canada."
+              ],
+        "lie":  2,
+        "n":  "Little Diomede belongs to the USA."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Russia lies entirely within Europe.",
+                  "Russia is the largest country by area.",
+                  "Russia spans both Europe and Asia."
+              ],
+        "lie":  0,
+        "n":  "Russia stretches across Europe and Asia."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Iceland has no volcanoes.",
+                  "Reykjavik is the capital of Iceland.",
+                  "Iceland sits on the Mid-Atlantic Ridge."
+              ],
+        "lie":  0,
+        "n":  "Iceland has many active volcanoes."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Mohenjo-daro lies in Iraq.",
+                  "Mohenjo-daro was part of the Indus Valley civilization.",
+                  "Mohenjo-daro is in Pakistan."
+              ],
+        "lie":  0,
+        "n":  "Mohenjo-daro is in Pakistan."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Lesotho is entirely surrounded by South Africa.",
+                  "Eswatini is entirely surrounded by South Africa.",
+                  "San Marino is entirely surrounded by Italy."
+              ],
+        "lie":  1,
+        "n":  "Eswatini also borders Mozambique."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Black Death struck Europe in the 1340s.",
+                  "The Black Death spread along trade routes from Asia.",
+                  "The Black Death struck Europe in the 1740s."
+              ],
+        "lie":  2,
+        "n":  "It struck Europe in the 1340s."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Gobekli Tepe is in Iraq.",
+                  "Gobekli Tepe is in Turkey.",
+                  "Gobekli Tepe is about 11,000 years old."
+              ],
+        "lie":  0,
+        "n":  "Gobekli Tepe is in Turkey."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Nauru is an island nation in the Pacific.",
+                  "Nauru lies in the Indian Ocean.",
+                  "Nauru is the smallest republic in the world."
+              ],
+        "lie":  1,
+        "n":  "Nauru is in the Pacific Ocean."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Columbus first reached the Americas in 1592.",
+                  "Columbus sailed across the Atlantic for the Spanish crown.",
+                  "Columbus first reached the Caribbean in 1492."
+              ],
+        "lie":  0,
+        "n":  "Columbus reached the Americas in 1492."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Battle of Hastings was fought in 1066.",
+                  "William of Normandy won at Hastings.",
+                  "The Battle of Hastings was fought in 1166."
+              ],
+        "lie":  2,
+        "n":  "It was fought in 1066."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Asia is the largest continent.",
+                  "Europe and Asia share one connected landmass.",
+                  "Africa is the largest continent."
+              ],
+        "lie":  2,
+        "n":  "Asia is the largest continent."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Titanic sank in 1912.",
+                  "The Titanic sank after hitting an iceberg.",
+                  "The Titanic sank in the Pacific Ocean."
+              ],
+        "lie":  2,
+        "n":  "The Titanic sank in the North Atlantic."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Alexandria was founded by Alexander the Great.",
+                  "Cairo is the capital of Egypt.",
+                  "Alexandria was founded by Julius Caesar."
+              ],
+        "lie":  2,
+        "n":  "Alexander the Great founded Alexandria."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Thirty Years\u0027 War lasted ten years.",
+                  "The Peace of Westphalia was signed in 1648.",
+                  "The Thirty Years\u0027 War began in 1618."
+              ],
+        "lie":  0,
+        "n":  "It lasted thirty years."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Mekong flows into the Black Sea.",
+                  "The Mekong flows through Laos.",
+                  "The Mekong ends in a delta in Vietnam."
+              ],
+        "lie":  0,
+        "n":  "It ends in the South China Sea."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Canberra is the capital of Australia.",
+                  "Australia is both a country and a continent.",
+                  "The Sydney Opera House is in Melbourne."
+              ],
+        "lie":  2,
+        "n":  "The Sydney Opera House is in Sydney."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Cape Horn is in Chile.",
+                  "The Cape of Good Hope is the southernmost point of Africa.",
+                  "Cape Agulhas is the southernmost point of Africa."
+              ],
+        "lie":  1,
+        "n":  "Cape Agulhas is farther south."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Statue of Liberty stands in New York Harbor.",
+                  "The Statue of Liberty was a gift from Britain.",
+                  "The Statue of Liberty was a gift from France."
+              ],
+        "lie":  1,
+        "n":  "It was a gift from France."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "It divided newly found lands between France and Spain.",
+                  "The Treaty of Tordesillas was signed in 1494.",
+                  "It divided newly found lands between Spain and Portugal."
+              ],
+        "lie":  0,
+        "n":  "It was between Spain and Portugal."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Angkor Wat is in Cambodia.",
+                  "Angkor Wat is in Thailand.",
+                  "Angkor Wat is the largest religious monument in the world."
+              ],
+        "lie":  1,
+        "n":  "Angkor Wat is in Cambodia."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Antarctica is the coldest continent.",
+                  "Antarctica is the smallest continent.",
+                  "Antarctica is mostly covered by ice."
+              ],
+        "lie":  1,
+        "n":  "Australia is the smallest continent."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Sudan\u0027s pyramids are older than the Giza pyramids.",
+                  "Sudan has more pyramids than Egypt.",
+                  "The Kushite pyramids include those at Meroe."
+              ],
+        "lie":  0,
+        "n":  "The Kushite pyramids came much later than Giza."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Julius Caesar was the first Roman emperor.",
+                  "Rome was said to be built on seven hills.",
+                  "Augustus was the first Roman emperor."
+              ],
+        "lie":  0,
+        "n":  "Augustus, not Julius Caesar, was the first emperor."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Dead Sea shore is the lowest land point on Earth.",
+                  "The Dead Sea lies between Israel and Jordan.",
+                  "The Dead Sea is in Egypt."
+              ],
+        "lie":  2,
+        "n":  "The Dead Sea borders Israel and Jordan."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Pacific is the largest ocean.",
+                  "The Atlantic Ocean lies between the Americas and Europe and Africa.",
+                  "The Indian Ocean is the largest ocean."
+              ],
+        "lie":  2,
+        "n":  "The Pacific Ocean is the largest."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Mount Kosciuszko is the highest peak on mainland Australia.",
+                  "Mount Kosciuszko was named by a Polish explorer.",
+                  "Mount Kosciuszko is the highest peak in all Oceania."
+              ],
+        "lie":  2,
+        "n":  "Puncak Jaya in New Guinea is higher."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Silk Road was one single paved road built by one emperor.",
+                  "The Silk Road linked China with the Mediterranean.",
+                  "Silk was one major good traded on the Silk Road."
+              ],
+        "lie":  0,
+        "n":  "It was a network of many routes."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Easter Island is famous for its moai statues.",
+                  "Easter Island belongs to Chile.",
+                  "Easter Island lies in the Atlantic Ocean."
+              ],
+        "lie":  2,
+        "n":  "Easter Island is in the Pacific."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Hawaii is in the Atlantic Ocean.",
+                  "Hawaii is a group of islands in the Pacific.",
+                  "Hawaii is a US state."
+              ],
+        "lie":  0,
+        "n":  "Hawaii is in the Pacific Ocean."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Venice has canals where many cities have streets.",
+                  "Venice is a city in Spain.",
+                  "Italy is shaped roughly like a boot."
+              ],
+        "lie":  1,
+        "n":  "Venice is in Italy."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Hadrian\u0027s Wall was built by Romans.",
+                  "Hadrian\u0027s Wall was built by the Normans.",
+                  "Hadrian\u0027s Wall is in northern England."
+              ],
+        "lie":  1,
+        "n":  "Romans built Hadrian\u0027s Wall."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Tokyo is the capital of Japan.",
+                  "Mount Fuji is a volcano in Japan.",
+                  "Mount Fuji is in South Korea."
+              ],
+        "lie":  2,
+        "n":  "Mount Fuji is in Japan."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Pig War of 1859 involved the USA and Britain.",
+                  "The Pig War killed dozens of soldiers.",
+                  "The only casualty of the Pig War was a pig."
+              ],
+        "lie":  1,
+        "n":  "Its only casualty was a pig."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Stonehenge is a ring of standing stones.",
+                  "Stonehenge is in Scotland.",
+                  "Stonehenge is on Salisbury Plain."
+              ],
+        "lie":  1,
+        "n":  "Stonehenge is in England."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Parthenon stands above Athens.",
+                  "The ancient Olympic Games began in Greece.",
+                  "The Parthenon stands in Sparta."
+              ],
+        "lie":  2,
+        "n":  "The Parthenon is in Athens."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Mount Kilimanjaro is the highest mountain in Africa.",
+                  "Mount Kilimanjaro is a volcano.",
+                  "Mount Kilimanjaro is in Egypt."
+              ],
+        "lie":  2,
+        "n":  "Kilimanjaro is in Tanzania."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Magna Carta was sealed in 1415.",
+                  "The Magna Carta was sealed by King John.",
+                  "The Magna Carta was sealed in 1215."
+              ],
+        "lie":  0,
+        "n":  "Magna Carta was sealed in 1215."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Great Sphinx has a lion\u0027s body.",
+                  "Egyptian pyramids were built as tombs for pharaohs.",
+                  "The Great Sphinx has the body of an eagle."
+              ],
+        "lie":  2,
+        "n":  "The Sphinx has a lion\u0027s body and a human head."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Point Nemo is named after Captain Nemo.",
+                  "Point Nemo lies in the Indian Ocean.",
+                  "Spacecraft are sometimes sent to crash near Point Nemo."
+              ],
+        "lie":  1,
+        "n":  "Point Nemo is in the South Pacific."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Anglo-Zanzibar War was fought in 1896.",
+                  "The Anglo-Zanzibar War lasted three days.",
+                  "The Anglo-Zanzibar War took place in Zanzibar."
+              ],
+        "lie":  1,
+        "n":  "It lasted under an hour."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Bolivia has a Pacific coastline.",
+                  "Bolivia has two capitals, La Paz and Sucre.",
+                  "Bolivia\u0027s Salar de Uyuni is the largest salt flat on Earth."
+              ],
+        "lie":  0,
+        "n":  "Bolivia is landlocked."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Great Emu War took place in New Zealand.",
+                  "The Great Emu War took place in Australia in 1932.",
+                  "Soldiers with machine guns were sent against emus."
+              ],
+        "lie":  0,
+        "n":  "It took place in Australia."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Archaeologists found that Vikings wore horned helmets in battle.",
+                  "Vikings came from Scandinavia.",
+                  "Vikings sailed in longships."
+              ],
+        "lie":  0,
+        "n":  "No Viking horned helmets were found; the idea is a myth."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Great Barrier Reef is off the coast of Queensland.",
+                  "The Great Barrier Reef is off the coast of Brazil.",
+                  "The Great Barrier Reef is the largest coral reef system."
+              ],
+        "lie":  1,
+        "n":  "It lies off Queensland, Australia."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Switzerland has no sea coast.",
+                  "Switzerland has a coastline on the Mediterranean.",
+                  "The Swiss Alps cover much of Switzerland."
+              ],
+        "lie":  1,
+        "n":  "Switzerland is landlocked."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Tataouine is in Morocco.",
+                  "Tatooine in Star Wars was named after Tataouine in Tunisia.",
+                  "Star Wars desert scenes were filmed in Tunisia."
+              ],
+        "lie":  0,
+        "n":  "Tataouine is in Tunisia."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Rosetta Stone was found in 1899.",
+                  "The Rosetta Stone helped decode Egyptian hieroglyphs.",
+                  "The Rosetta Stone was found in 1799."
+              ],
+        "lie":  0,
+        "n":  "It was found in 1799."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Genghis Khan founded the Mongol Empire.",
+                  "Attila the Hun founded the Mongol Empire.",
+                  "The Mongol Empire was the largest contiguous land empire."
+              ],
+        "lie":  1,
+        "n":  "Genghis Khan founded the Mongol Empire."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Istanbul was once called Constantinople.",
+                  "Istanbul lies on two continents.",
+                  "Istanbul is the capital of Turkey."
+              ],
+        "lie":  2,
+        "n":  "Turkey\u0027s capital is Ankara."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Constantinople fell in 1553.",
+                  "Mehmed II conquered Constantinople for the Ottomans.",
+                  "Constantinople fell in 1453."
+              ],
+        "lie":  0,
+        "n":  "Constantinople fell in 1453."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Bastille was stormed on 14 July 1789.",
+                  "The Bastille was stormed in 1689.",
+                  "The French Revolution began in 1789."
+              ],
+        "lie":  1,
+        "n":  "It was stormed in 1789."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Great Zimbabwe is in Ghana.",
+                  "Great Zimbabwe is a ruined stone city.",
+                  "Zimbabwe is named after Great Zimbabwe."
+              ],
+        "lie":  0,
+        "n":  "Great Zimbabwe is in Zimbabwe."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Terracotta Army was found near Xi\u0027an in 1974.",
+                  "Farmers digging a well found the Terracotta Army.",
+                  "The Terracotta Army guards a Han dynasty emperor."
+              ],
+        "lie":  2,
+        "n":  "It guards Qin Shi Huang."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Gutenberg developed his press in Mainz.",
+                  "Gutenberg\u0027s press was developed in the 15th century.",
+                  "Gutenberg\u0027s press was invented in the 13th century."
+              ],
+        "lie":  2,
+        "n":  "It was developed in the 1400s."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Colosseum is in Athens.",
+                  "The Eiffel Tower is in Paris.",
+                  "The Colosseum is a famous amphitheatre."
+              ],
+        "lie":  0,
+        "n":  "The Colosseum is in Rome, Italy."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "About a quarter of the Netherlands lies below sea level.",
+                  "No part of the Netherlands lies below sea level.",
+                  "Amsterdam is the capital of the Netherlands."
+              ],
+        "lie":  1,
+        "n":  "Much of the Netherlands is below sea level."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Liechtenstein is doubly landlocked.",
+                  "Switzerland is doubly landlocked.",
+                  "Uzbekistan is doubly landlocked."
+              ],
+        "lie":  1,
+        "n":  "Switzerland borders Italy and Germany, which have coasts."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The USA bought Alaska from Britain.",
+                  "The USA bought Alaska in 1867.",
+                  "Alaska was bought for 7.2 million dollars."
+              ],
+        "lie":  0,
+        "n":  "It bought Alaska from Russia."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Cleopatra was born in Rome.",
+                  "Cleopatra lived closer in time to the Moon landing than to the Great Pyramid\u0027s building.",
+                  "Cleopatra was of Ptolemaic Greek descent."
+              ],
+        "lie":  0,
+        "n":  "Cleopatra was born in Alexandria."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Amazon River flows mainly through Brazil.",
+                  "The Amazon River is in Africa.",
+                  "The Nile flows through Egypt."
+              ],
+        "lie":  1,
+        "n":  "The Amazon River is in South America."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Lake Titicaca lies on the border of Peru and Bolivia.",
+                  "Lake Titicaca is high in the Andes.",
+                  "Lake Titicaca lies on the border of Chile and Argentina."
+              ],
+        "lie":  2,
+        "n":  "It borders Peru and Bolivia."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Joan of Arc was burned at the stake in 1431.",
+                  "Joan of Arc fought for France.",
+                  "Joan of Arc fought for England."
+              ],
+        "lie":  2,
+        "n":  "She fought for France."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Mount Vesuvius buried Pompeii in 79 AD.",
+                  "Mount Etna buried Pompeii in 79 AD.",
+                  "Pompeii lies near Naples."
+              ],
+        "lie":  1,
+        "n":  "Vesuvius buried Pompeii."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Napoleon was exiled to Elba.",
+                  "Napoleon died in exile on Corsica.",
+                  "Napoleon died on Saint Helena."
+              ],
+        "lie":  1,
+        "n":  "He died on Saint Helena."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Panama Canal opened in 1914.",
+                  "The Panama Canal opened in 1869.",
+                  "The Panama Canal crosses the Isthmus of Panama."
+              ],
+        "lie":  1,
+        "n":  "The Panama Canal opened in 1914; Suez opened in 1869."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Hannibal led war elephants over the Alps.",
+                  "Carthage lay in what is now Libya.",
+                  "Carthage lay in what is now Tunisia."
+              ],
+        "lie":  1,
+        "n":  "Carthage was in Tunisia."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Mansa Musa made a famous pilgrimage to Mecca in 1324.",
+                  "Mansa Musa ruled the Mali Empire.",
+                  "Mansa Musa ruled the Songhai Empire."
+              ],
+        "lie":  2,
+        "n":  "Mansa Musa ruled Mali."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Strait of Gibraltar is about 140 kilometres wide at its narrowest.",
+                  "The Strait of Gibraltar separates Spain and Morocco.",
+                  "The Strait of Gibraltar links the Atlantic and the Mediterranean."
+              ],
+        "lie":  0,
+        "n":  "It is about 14 kilometres wide at its narrowest."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Taj Mahal was built as a tomb for Mumtaz Mahal.",
+                  "The Taj Mahal is in the Indian city of Agra.",
+                  "The Taj Mahal is in Turkey."
+              ],
+        "lie":  2,
+        "n":  "The Taj Mahal is in Agra, India."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Great Wall of China was built in a single decade.",
+                  "The Great Wall of China is in China.",
+                  "The Great Wall of China was built over many centuries."
+              ],
+        "lie":  0,
+        "n":  "It was built over many centuries by several dynasties."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Tenochtitlan was the capital of the Inca Empire.",
+                  "Mexico City is built on the site of Tenochtitlan.",
+                  "The Aztec capital was Tenochtitlan."
+              ],
+        "lie":  0,
+        "n":  "Tenochtitlan was the Aztec capital."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The War of Jenkins\u0027 Ear began in 1739.",
+                  "The War of Jenkins\u0027 Ear involved Britain.",
+                  "The War of Jenkins\u0027 Ear was fought between France and Spain."
+              ],
+        "lie":  2,
+        "n":  "It was fought between Britain and Spain."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Mount Rushmore is in South Dakota.",
+                  "Mount Rushmore shows three US presidents.",
+                  "Mount Rushmore shows four US presidents."
+              ],
+        "lie":  1,
+        "n":  "It shows four presidents."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Brazil\u0027s official language is Spanish.",
+                  "Rio de Janeiro has the Christ the Redeemer statue.",
+                  "People in Brazil mostly speak Portuguese."
+              ],
+        "lie":  0,
+        "n":  "Brazil\u0027s official language is Portuguese."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Machu Picchu was built by the Aztecs.",
+                  "Machu Picchu is high in the Andes mountains.",
+                  "Machu Picchu is in Peru."
+              ],
+        "lie":  0,
+        "n":  "Machu Picchu was built by the Inca."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Vasa sank on its maiden voyage in 1628.",
+                  "The Vasa sank in 1728.",
+                  "The Vasa was raised in 1961."
+              ],
+        "lie":  1,
+        "n":  "The Vasa sank in 1628."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Genghis Khan died in 1227.",
+                  "The location of Genghis Khan\u0027s tomb is unknown.",
+                  "Genghis Khan\u0027s tomb was found in 1927 and is now a museum."
+              ],
+        "lie":  2,
+        "n":  "His tomb has never been found."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Apollo 11 landed on the Moon in 1969.",
+                  "Buzz Aldrin was the first person to step on the Moon.",
+                  "Neil Armstrong was the first person to step on the Moon."
+              ],
+        "lie":  1,
+        "n":  "Neil Armstrong stepped out first."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Panama Canal links the Atlantic and Pacific oceans.",
+                  "The Suez Canal links the Atlantic and Pacific oceans.",
+                  "The Suez Canal links the Mediterranean and Red Seas."
+              ],
+        "lie":  1,
+        "n":  "Suez links the Mediterranean and Red Seas."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Canada has ten provinces.",
+                  "Canada has twelve provinces.",
+                  "Canada\u0027s flag shows a red maple leaf."
+              ],
+        "lie":  1,
+        "n":  "Canada has ten provinces and three territories."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Niagara Falls lies on the border of Mexico and the USA.",
+                  "Niagara Falls lies on the border of Canada and the USA.",
+                  "Ottawa is the capital of Canada."
+              ],
+        "lie":  0,
+        "n":  "Niagara Falls is on the Canada-USA border."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Petra in Jordan is carved into rose-coloured rock.",
+                  "Petra was built by the Nabataeans.",
+                  "Petra was built by the Romans."
+              ],
+        "lie":  2,
+        "n":  "The Nabataeans built Petra."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "London sits on the River Thames.",
+                  "London sits on the River Seine.",
+                  "Big Ben is the nickname of the bell in Westminster\u0027s clock tower."
+              ],
+        "lie":  1,
+        "n":  "London is on the Thames; the Seine is in Paris."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Sahara is the largest hot desert on Earth.",
+                  "The Sahara is in central Australia.",
+                  "The Sahara covers much of northern Africa."
+              ],
+        "lie":  1,
+        "n":  "The Sahara is in northern Africa."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Chimborazo is in Peru.",
+                  "Chimborazo\u0027s summit is farthest from Earth\u0027s center.",
+                  "Everest is the highest mountain above sea level."
+              ],
+        "lie":  0,
+        "n":  "Chimborazo is in Ecuador."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Great Pyramid is the only ancient wonder still largely standing.",
+                  "The Lighthouse of Alexandria stood in Egypt.",
+                  "The Colossus of Rhodes stood on Crete."
+              ],
+        "lie":  2,
+        "n":  "It stood on the island of Rhodes."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Sputnik 1 launched in 1957.",
+                  "Baikonur Cosmodrome is in Kazakhstan.",
+                  "Sputnik 1 launched in 1967."
+              ],
+        "lie":  2,
+        "n":  "Sputnik 1 launched in 1957."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Danube flows through Paris.",
+                  "The Danube flows through Vienna.",
+                  "The Danube flows through Budapest."
+              ],
+        "lie":  0,
+        "n":  "Paris sits on the Seine."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Krakatoa is in the Philippines.",
+                  "Krakatoa erupted in 1883.",
+                  "Krakatoa is in Indonesia."
+              ],
+        "lie":  0,
+        "n":  "Krakatoa is in Indonesia."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "World War I began in 1914.",
+                  "World War II ended in 1945.",
+                  "World War II began in 1949."
+              ],
+        "lie":  2,
+        "n":  "World War II began in 1939."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Timbuktu is in Morocco.",
+                  "Timbuktu was a famed medieval center of learning.",
+                  "Timbuktu is in Mali."
+              ],
+        "lie":  0,
+        "n":  "Timbuktu is in Mali."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Berlin Wall fell in 1999.",
+                  "The Berlin Wall fell in 1989.",
+                  "Berlin is the capital of Germany."
+              ],
+        "lie":  0,
+        "n":  "The Berlin Wall fell in 1989."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Lake Baikal is the deepest lake in the world.",
+                  "Lake Baikal is in Siberia.",
+                  "Lake Baikal is in Kazakhstan."
+              ],
+        "lie":  2,
+        "n":  "Lake Baikal is in Russia."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Greenland is the world\u0027s largest island.",
+                  "Nuuk is Greenland\u0027s capital.",
+                  "Greenland is mostly covered in forest, despite its name."
+              ],
+        "lie":  2,
+        "n":  "Most of Greenland is covered in ice."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Bering Strait separates Russia and Alaska.",
+                  "The Bering Strait links the Pacific and Arctic oceans.",
+                  "The Bering Strait separates Asia and Australia."
+              ],
+        "lie":  2,
+        "n":  "It separates Russia and Alaska."
+    }
+]

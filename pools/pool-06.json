@@ -1,0 +1,1002 @@
+[
+ {
+  "d": "easy",
+  "s": [
+   "Octopuses have three hearts.",
+   "Bananas are botanically classified as berries.",
+   "Strawberries are botanically true berries."
+  ],
+  "lie": 2,
+  "n": "Strawberries are not true berries; their seeds sit on the outside."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "A group of crows is called a murder.",
+   "Wombats produce cube-shaped droppings.",
+   "Kangaroos produce cube-shaped droppings."
+  ],
+  "lie": 2,
+  "n": "Wombats, not kangaroos, produce cube-shaped droppings."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Sharks first appeared after the dinosaurs.",
+   "Honey can last thousands of years without spoiling.",
+   "Sharks are older than trees."
+  ],
+  "lie": 0,
+  "n": "Sharks are far older than the dinosaurs."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "A day on Venus is longer than its year.",
+   "A day on Mars is longer than its year.",
+   "Mars looks red because of iron oxide, basically rust."
+  ],
+  "lie": 1,
+  "n": "A Martian day is about 24.6 hours; its year is 687 Earth days."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Harvard University is older than the Aztec Empire.",
+   "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+   "Oxford University is older than the Aztec Empire."
+  ],
+  "lie": 0,
+  "n": "Harvard was founded in 1636, long after the Aztec Empire began."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Scotland's national animal is the unicorn.",
+   "Switzerland's national flag is square.",
+   "Monaco is the smallest country in the world by area."
+  ],
+  "lie": 2,
+  "n": "Vatican City is smaller than Monaco."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Dogs cannot taste sweetness.",
+   "Sloths can hold their breath longer than dolphins.",
+   "Cats cannot taste sweetness."
+  ],
+  "lie": 0,
+  "n": "Cats cannot taste sweetness, but dogs can."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Eiffel Tower was built for the 1900 World's Fair.",
+   "The Eiffel Tower grows a few centimeters taller in hot weather.",
+   "The Eiffel Tower was originally permitted to stand for only 20 years."
+  ],
+  "lie": 0,
+  "n": "It was built for the 1889 World's Fair."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Hummingbirds can fly backwards.",
+   "Gentoo penguins have been seen offering pebbles to partners.",
+   "Eagles can fly backwards."
+  ],
+  "lie": 2,
+  "n": "Eagles cannot fly backwards; hummingbirds can."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Russia spans eleven time zones.",
+   "Lake Hillier, a naturally pink lake, is in Canada.",
+   "Australia has a naturally pink lake called Lake Hillier."
+  ],
+  "lie": 1,
+  "n": "Lake Hillier is in Western Australia."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Adult humans have 306 bones.",
+   "Babies are born with more bones than adults have.",
+   "Fingernails grow faster than toenails."
+  ],
+  "lie": 0,
+  "n": "Adults have 206 bones."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Sound cannot travel through the vacuum of space.",
+   "In 1893 the US Supreme Court ruled tomatoes are fruits.",
+   "Tomatoes are botanically fruits."
+  ],
+  "lie": 1,
+  "n": "The Court ruled tomatoes are vegetables for tariff purposes."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Dolphins sleep with one half of the brain at a time.",
+   "Sea otters keep a favorite rock in a skin pocket under the arm.",
+   "Sea otters store their rocks in a pouch under the tail."
+  ],
+  "lie": 2,
+  "n": "The pocket is under the foreleg."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Antarctica is technically a desert.",
+   "Antarctica holds about 90 percent of the world's ice.",
+   "The Sahara is the largest desert on Earth, counting cold ones."
+  ],
+  "lie": 2,
+  "n": "Antarctica is larger than the Sahara."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Lego is a Swedish company.",
+   "The name Lego comes from the Danish words for play well.",
+   "Lego bricks made in 1958 still fit with bricks made today."
+  ],
+  "lie": 0,
+  "n": "Lego is a Danish company."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Peanuts grow on tall trees.",
+   "Peanuts are legumes, not true nuts.",
+   "A cashew nut grows attached to the bottom of a cashew apple."
+  ],
+  "lie": 0,
+  "n": "Peanuts grow underground."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Pineapples grow on tall trees.",
+   "A pineapple plant takes around two years to produce fruit.",
+   "Early cultivated carrots were often purple or yellow."
+  ],
+  "lie": 0,
+  "n": "Pineapples grow from a low plant on the ground."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Great Wall of China cannot be seen from the Moon with the naked eye.",
+   "The Moon has moonquakes.",
+   "The far side of the Moon is permanently dark."
+  ],
+  "lie": 2,
+  "n": "The far side gets sunlight; it just never faces Earth."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Bats are the only mammals capable of true flight.",
+   "Lightning is hotter than the surface of the Sun.",
+   "Flying squirrels are capable of true flight."
+  ],
+  "lie": 2,
+  "n": "Flying squirrels glide; they cannot truly fly."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Vikings are not known to have worn horned helmets in battle.",
+   "The Anglo-Zanzibar War of 1896 lasted about three days.",
+   "Pirates rarely made captives walk the plank."
+  ],
+  "lie": 1,
+  "n": "It lasted less than an hour."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Jellyfish have no brain.",
+   "Snails can sleep for up to three years.",
+   "Starfish have a large brain in their center."
+  ],
+  "lie": 2,
+  "n": "Starfish have no brain."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Clownfish are all born female.",
+   "Male seahorses give birth.",
+   "Clownfish are all born male."
+  ],
+  "lie": 0,
+  "n": "Clownfish are born male; the dominant one becomes female."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "An ostrich's eye is bigger than its brain.",
+   "Flamingos are born bright pink.",
+   "A flamingo's pink color comes from its diet."
+  ],
+  "lie": 1,
+  "n": "Flamingo chicks are born grey or white."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Dead Sea is so salty that people float easily in it.",
+   "The Dead Sea is in Africa.",
+   "The Dead Sea shore is the lowest land on Earth."
+  ],
+  "lie": 1,
+  "n": "The Dead Sea lies between Israel, Jordan and the West Bank."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Horses have a stomach with four compartments.",
+   "Cows have a stomach with four compartments.",
+   "Horses can sleep standing up."
+  ],
+  "lie": 0,
+  "n": "Cows have four stomach compartments; horses have one."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "A camel's hump stores water.",
+   "A camel's hump stores fat, not water.",
+   "Camels have three eyelids."
+  ],
+  "lie": 0,
+  "n": "The hump stores fat."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Elephants can recognize themselves in a mirror.",
+   "Elephants can use their trunks as snorkels while swimming.",
+   "Elephants can jump about a meter off the ground."
+  ],
+  "lie": 2,
+  "n": "Elephants cannot jump."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Giraffes have seven neck vertebrae, like humans.",
+   "A giraffe's tongue is dark purple-blue.",
+   "Giraffes usually sleep about ten hours a night."
+  ],
+  "lie": 2,
+  "n": "Giraffes sleep only a few hours a day, in short naps."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Statue of Liberty was a gift from France.",
+   "The Statue of Liberty is made of copper.",
+   "The Statue of Liberty was originally green."
+  ],
+  "lie": 2,
+  "n": "It was originally shiny copper-brown; oxidation turned it green."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Poutine was invented in Ontario.",
+   "The maple leaf on Canada's flag has 11 points.",
+   "Poutine comes from Quebec."
+  ],
+  "lie": 0,
+  "n": "Poutine originated in Quebec."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Post-it notes came from an adhesive that was too weak.",
+   "Bubble wrap was originally invented as packing material.",
+   "The Popsicle was invented by an eleven-year-old."
+  ],
+  "lie": 1,
+  "n": "Bubble wrap was first meant to be textured wallpaper."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Coca-Cola was originally sold as a medicinal tonic.",
+   "Pepsi was originally called Brad's Drink.",
+   "Coca-Cola was invented in London."
+  ],
+  "lie": 2,
+  "n": "Coca-Cola was invented in Atlanta, Georgia."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The ancient Olympics were held every two years.",
+   "Ancient Olympic athletes competed without clothes.",
+   "The ancient Olympics were held in Olympia, Greece."
+  ],
+  "lie": 0,
+  "n": "They were held every four years."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Mona Lisa hangs in the Louvre.",
+   "The Mona Lisa was stolen in 1911.",
+   "The Mona Lisa was stolen in 1911 and never recovered."
+  ],
+  "lie": 2,
+  "n": "It was recovered in 1913."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Polar bears live in Antarctica.",
+   "Polar bears have black skin under their fur.",
+   "Emperor penguins breed only in Antarctica."
+  ],
+  "lie": 0,
+  "n": "Polar bears live in the Arctic."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Humans give off a faint glow too dim for the eye to see.",
+   "Fireflies produce light with very little heat.",
+   "Fireflies are a kind of fly."
+  ],
+  "lie": 2,
+  "n": "Fireflies are beetles."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Spiders are not insects.",
+   "Spiders are insects.",
+   "Butterflies taste with their feet."
+  ],
+  "lie": 1,
+  "n": "Spiders are arachnids, not insects."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Chocolate is toxic to dogs.",
+   "Grapes are safe for dogs to eat.",
+   "Dalmatian puppies are born white."
+  ],
+  "lie": 1,
+  "n": "Grapes can be toxic to dogs."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Pluto was reclassified as a dwarf planet in 1996.",
+   "Saturn is less dense than water.",
+   "Pluto was reclassified as a dwarf planet in 2006."
+  ],
+  "lie": 0,
+  "n": "The reclassification happened in 2006."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Sahara was green and grassy several thousand years ago.",
+   "Snow has never fallen in the Sahara.",
+   "The Sahara is roughly the size of the United States."
+  ],
+  "lie": 1,
+  "n": "Snow has fallen in the Sahara, including Ain Sefra, Algeria."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Australian soldiers with machine guns were sent against emus in 1932.",
+   "New Zealand soldiers were sent against emus in 1932.",
+   "Australia is wider than the Moon."
+  ],
+  "lie": 1,
+  "n": "It was Australia, in the Emu War."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Ice Hotel in Jukkasjarvi, Sweden, is rebuilt every year.",
+   "A penguin was made a brigadier by Denmark's royal guard.",
+   "A penguin named Nils Olav was knighted by Norway's King's Guard."
+  ],
+  "lie": 1,
+  "n": "The penguin, Nils Olav, serves Norway's King's Guard."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "A laughter epidemic in Tanganyika in 1962 closed schools.",
+   "The dancing plague of 1518 struck Venice.",
+   "The dancing plague of 1518 struck Strasbourg."
+  ],
+  "lie": 1,
+  "n": "It struck Strasbourg."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Isaac Newton ran the Bank of England.",
+   "Isaac Newton ran the Royal Mint.",
+   "Newton prosecuted counterfeiters."
+  ],
+  "lie": 0,
+  "n": "Newton ran the Royal Mint."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Bhutan famously measures Gross National Happiness.",
+   "Switzerland's flag is square.",
+   "Nepal's national flag is a perfect square."
+  ],
+  "lie": 2,
+  "n": "Nepal's flag is two stacked pennants, not rectangular."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Vatican City has an airport with a runway.",
+   "Vatican City has an ATM with instructions in Latin.",
+   "Vatican City has its own railway station."
+  ],
+  "lie": 0,
+  "n": "It has a helipad but no runway."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Denmark keeps an approved list of baby names.",
+   "Swiss law requires owners to keep at least two cats.",
+   "In Thailand, stepping on a baht banknote is considered offensive."
+  ],
+  "lie": 1,
+  "n": "Swiss law requires at least two guinea pigs."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Pastry War between France and Mexico began in 1838.",
+   "The Hundred Years' War lasted exactly 100 years.",
+   "The War of the Oaken Bucket began over a stolen bucket."
+  ],
+  "lie": 1,
+  "n": "It lasted 116 years."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "In the 1859 Pig War, the only casualty was a pig.",
+   "The War of Jenkins' Ear was fought between Britain and France.",
+   "The Aroostook War had no battle deaths."
+  ],
+  "lie": 1,
+  "n": "It was fought between Britain and Spain."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Hippos secrete a red-orange fluid that protects their skin.",
+   "Hippos are close relatives of pigs.",
+   "Hippos cannot swim and push off the bottom."
+  ],
+  "lie": 1,
+  "n": "Their closest relatives are whales and dolphins."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Crows can recognize human faces and hold grudges.",
+   "Pigeons can learn to tell Monet from Picasso.",
+   "Goldfish have a three-second memory."
+  ],
+  "lie": 2,
+  "n": "Goldfish remember things for months."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "A solar day on Mercury lasts about 176 Earth days.",
+   "Mercury has two moons.",
+   "Saturn's moon Titan has lakes of liquid methane."
+  ],
+  "lie": 1,
+  "n": "Mercury has no moons."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Iceland's parliament is called the Folketing.",
+   "Iceland's Althing was founded around 930.",
+   "Most Icelanders use patronymics instead of family names."
+  ],
+  "lie": 0,
+  "n": "It is called the Althing."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Japan's Okunoshima island is known for its many monkeys.",
+   "Tashirojima in Japan is known for its many cats.",
+   "Deer in Nara Park bow to visitors for crackers."
+  ],
+  "lie": 0,
+  "n": "Okunoshima is known for its many rabbits."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Venice's buildings stand on steel piles.",
+   "Mexico City is sinking.",
+   "Amsterdam is built on wooden piles."
+  ],
+  "lie": 0,
+  "n": "Venice stands on wooden piles."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Napoleon was once attacked by a mass of rabbits.",
+   "Napoleon was exiled to Saint Helena.",
+   "Napoleon was once attacked by a swarm of bats."
+  ],
+  "lie": 2,
+  "n": "The attackers were rabbits."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "A honeybee makes about one-twelfth of a teaspoon of honey in its life.",
+   "A honeybee makes about a cup of honey in its life.",
+   "Honeybees communicate with a waggle dance."
+  ],
+  "lie": 1,
+  "n": "About one-twelfth of a teaspoon."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Roman launderers used urine to clean clothes.",
+   "Romans made a fermented fish sauce called garum.",
+   "Julius Caesar was once kidnapped by Vikings."
+  ],
+  "lie": 2,
+  "n": "Caesar was kidnapped by pirates."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Great Pyramid was the tallest man-made structure for about 3,800 years.",
+   "Pyramid builders were paid workers, not slaves.",
+   "The Great Pyramid was the tallest structure for about 380 years."
+  ],
+  "lie": 2,
+  "n": "About 3,800 years."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Einstein was offered the presidency of Israel in 1952.",
+   "Einstein won the Nobel Prize for the photoelectric effect.",
+   "Einstein failed math in school."
+  ],
+  "lie": 2,
+  "n": "Einstein excelled at math as a student."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Mark Twain was born in a year Halley's Comet appeared.",
+   "Mark Twain died in 1920.",
+   "Mark Twain's real name was Samuel Clemens."
+  ],
+  "lie": 1,
+  "n": "He died in 1910."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Alfred Nobel invented gunpowder.",
+   "Alfred Nobel once read a mistaken obituary of himself.",
+   "Nobel invented dynamite."
+  ],
+  "lie": 0,
+  "n": "Gunpowder is much older; Nobel invented dynamite."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Boring, Oregon, is twinned with Dull, Scotland.",
+   "The village of Llanfair PG is on the island of Anglesey.",
+   "The Welsh village name Llanfairpwllgwyngyll has only 18 letters."
+  ],
+  "lie": 2,
+  "n": "The full name has 58 letters."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Iceland has a tradition of giving books on Christmas Eve.",
+   "Iceland's Yule Cat is said to eat people without new clothes.",
+   "Iceland has seven Yule Lads."
+  ],
+  "lie": 2,
+  "n": "Iceland has thirteen Yule Lads."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Canada received tulip bulbs from the Dutch royal family after World War II.",
+   "Tulip mania peaked in 1737.",
+   "Tulip mania prices peaked in 1637."
+  ],
+  "lie": 1,
+  "n": "It peaked in 1637."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Brazil nuts contain traces of radioactive material.",
+   "Bananas are slightly radioactive because of uranium.",
+   "Human bodies contain radioactive potassium-40."
+  ],
+  "lie": 1,
+  "n": "Bananas contain potassium-40, not uranium."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Tardigrades can survive the vacuum of space.",
+   "Axolotls can regrow lost limbs.",
+   "Naked mole-rats are native to Australia."
+  ],
+  "lie": 2,
+  "n": "They are native to East Africa."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Leaning Tower of Pisa took about 200 years to build.",
+   "Engineers reduced the tower's tilt in the 1990s and early 2000s.",
+   "The Leaning Tower of Pisa was built to lean on purpose."
+  ],
+  "lie": 2,
+  "n": "It leaned because of soft soil."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Paris Catacombs hold the remains of millions.",
+   "The Great Stink of 1858 made Parliament hang lime-soaked curtains.",
+   "The Great Stink of 1858 hit Paris."
+  ],
+  "lie": 2,
+  "n": "It hit London."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Greenland sharks can live for centuries.",
+   "Ming the clam lived about 507 years.",
+   "Ming the clam was found in the Pacific off Japan."
+  ],
+  "lie": 2,
+  "n": "It was found off Iceland."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The capybara is the largest living rodent.",
+   "Amazon river dolphins can be pink.",
+   "Capybaras are native to Africa."
+  ],
+  "lie": 2,
+  "n": "Capybaras are native to South America."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "A coffee bean is the seed of a cherry-like fruit.",
+   "Cinnamon comes from the root of a tree.",
+   "Vanilla comes from an orchid."
+  ],
+  "lie": 1,
+  "n": "Cinnamon comes from the bark."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Hawaiian has 13 letters.",
+   "Rotokas is spoken in Australia.",
+   "Rotokas has only twelve letters."
+  ],
+  "lie": 1,
+  "n": "It is spoken in Papua New Guinea."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Schadenfreude is a Swedish word.",
+   "Tsundoku is Japanese for buying books and leaving them unread.",
+   "Kalsarikannit is a Finnish word for drinking at home in underwear."
+  ],
+  "lie": 0,
+  "n": "Schadenfreude is German."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Chopin's heart is kept in a church in Paris.",
+   "Haydn's skull was stolen after his burial.",
+   "Mozart composed music at age five."
+  ],
+  "lie": 0,
+  "n": "It is kept in Warsaw."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The London Beer Flood of 1814 killed eight people.",
+   "The Boston Molasses Flood of 1919 killed 21 people.",
+   "The London Beer Flood of 1814 killed over 100 people."
+  ],
+  "lie": 2,
+  "n": "It killed eight."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Victor Lustig sold the Statue of Liberty for scrap.",
+   "Victor Lustig sold the Eiffel Tower for scrap.",
+   "George Parker repeatedly sold the Brooklyn Bridge to gullible buyers."
+  ],
+  "lie": 0,
+  "n": "Lustig sold the Eiffel Tower."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The CIA ran a cat-spy project called Acoustic Kitty.",
+   "Acoustic Kitty was a KGB project.",
+   "B. F. Skinner trained pigeons to guide missiles."
+  ],
+  "lie": 1,
+  "n": "It was a CIA project."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The Cadaver Synod took place in 1097.",
+   "Pope Stephen VI put a dead pope on trial in the Cadaver Synod.",
+   "Medieval courts sometimes tried animals."
+  ],
+  "lie": 0,
+  "n": "It took place in 897."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Emperor Norton lived in Chicago.",
+   "Emperor Norton declared himself Emperor of the United States.",
+   "Businesses accepted Emperor Norton's homemade currency."
+  ],
+  "lie": 0,
+  "n": "He lived in San Francisco."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Sealand is a fort off the coast of Ireland.",
+   "Sealand sits on a former World War II sea fort.",
+   "Sealand declared independence in 1967."
+  ],
+  "lie": 0,
+  "n": "It is off the coast of England."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Piltdown Man was found in France.",
+   "The Cottingley Fairies photos fooled Arthur Conan Doyle.",
+   "Piltdown Man was exposed as a hoax in 1953."
+  ],
+  "lie": 0,
+  "n": "It was supposedly found in England."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Wojtek was a bear that helped carry shells at Monte Cassino.",
+   "Wojtek was officially promoted to corporal.",
+   "Wojtek the bear served in the British Navy."
+  ],
+  "lie": 2,
+  "n": "He served with the Polish II Corps."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Hiroo Onoda continued fighting in the Philippines until 1974.",
+   "Hiroo Onoda surrendered in 1954.",
+   "Onoda surrendered only after his former commander ordered it."
+  ],
+  "lie": 1,
+  "n": "He surrendered in 1974."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Nine-banded armadillos usually give birth to identical quadruplets.",
+   "Armadillos are close relatives of hedgehogs.",
+   "Nine-banded armadillos can walk underwater across rivers."
+  ],
+  "lie": 1,
+  "n": "Their relatives are sloths and anteaters."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "A marathoner in the 1904 Olympics was chased by dogs.",
+   "The 1904 Olympic marathon was held in Paris.",
+   "Thomas Hicks won the 1904 Olympic marathon after being given strychnine."
+  ],
+  "lie": 1,
+  "n": "It was held in St. Louis."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "A group of ferrets is called a business.",
+   "A group of kangaroos is called a flock.",
+   "A group of jellyfish is called a smack."
+  ],
+  "lie": 1,
+  "n": "It is called a mob."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The 1969 Soccer War between Honduras and El Salvador lasted about 100 hours.",
+   "Britain and Iceland fought the Cod Wars.",
+   "The Soccer War lasted about 100 days."
+  ],
+  "lie": 2,
+  "n": "It lasted about 100 hours."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Chimborazo's summit is farther from Earth's center than Everest's.",
+   "K2's summit is the farthest from Earth's center.",
+   "Mauna Kea is taller than Everest from base to peak."
+  ],
+  "lie": 1,
+  "n": "Chimborazo's summit is."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Lake Baikal holds about a fifth of the world's unfrozen fresh water.",
+   "Lake Baikal is home to the nerpa, a freshwater seal.",
+   "Lake Baikal is in Mongolia."
+  ],
+  "lie": 2,
+  "n": "It is in Russia."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Crocodiles are warm-blooded.",
+   "Crocodiles cannot stick out their tongues.",
+   "Crocodiles swallow stones."
+  ],
+  "lie": 0,
+  "n": "Crocodiles are cold-blooded."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The Rubik's Cube was invented in Japan.",
+   "Ernő Rubik invented the Rubik's Cube as a teaching tool.",
+   "The Rubik's Cube has about 43 quintillion positions."
+  ],
+  "lie": 0,
+  "n": "It was invented in Hungary."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Pringles were invented by Nestle.",
+   "Fredric Baur's ashes were buried in a Pringles can.",
+   "Pringles have a hyperbolic paraboloid shape."
+  ],
+  "lie": 0,
+  "n": "Procter and Gamble developed Pringles."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Geim's Ig Nobel was for levitating a hamster.",
+   "Andre Geim won both an Ig Nobel and a Nobel Prize.",
+   "Ig Nobels honor research that makes people laugh, then think."
+  ],
+  "lie": 0,
+  "n": "It was for levitating a frog."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The Wow! signal was detected in 1997 by Arecibo.",
+   "The Wow! signal was detected in 1977.",
+   "The Wow! signal was detected by Ohio's Big Ear telescope."
+  ],
+  "lie": 0,
+  "n": "It was detected in 1977 at Big Ear."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The Cat in the Hat uses 236 different words.",
+   "The Cat in the Hat uses only 50 different words.",
+   "Green Eggs and Ham came from a bet."
+  ],
+  "lie": 1,
+  "n": "It uses 236 different words."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Stubbs, the honorary mayor of Talkeetna, was a dog.",
+   "Stubbs, a cat, was honorary mayor of Talkeetna, Alaska.",
+   "Sergeant Stubby, a dog, was a decorated World War I mascot."
+  ],
+  "lie": 0,
+  "n": "Stubbs was a cat."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Senegal's Lake Retba is pink.",
+   "Belize has a huge sinkhole called the Great Blue Hole.",
+   "Lake Retba is in Kenya."
+  ],
+  "lie": 2,
+  "n": "It is in Senegal."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The word quarantine comes from words for forty days.",
+   "The word robot comes from a Polish play.",
+   "The word robot comes from a Czech play."
+  ],
+  "lie": 1,
+  "n": "It comes from a Czech play."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Robinson Crusoe was likely inspired by Alexander Selkirk.",
+   "Selkirk was marooned in the Caribbean.",
+   "Selkirk lived on his island for over four years."
+  ],
+  "lie": 1,
+  "n": "He was marooned in the Pacific, near Chile."
+ }
+]

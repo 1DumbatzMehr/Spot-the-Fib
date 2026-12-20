@@ -1,0 +1,1002 @@
+[
+    {
+        "d":  "easy",
+        "s":  [
+                  "Water boils at 80 degrees Celsius at sea level.",
+                  "Water freezes at 0 degrees Celsius.",
+                  "Lightning is hotter than the surface of the Sun."
+              ],
+        "lie":  0,
+        "n":  "Water boils at 100 degrees Celsius at sea level."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Earth orbits the Sun about once every 365 days.",
+                  "The Moon is bigger than the Earth.",
+                  "The Sun is a star."
+              ],
+        "lie":  1,
+        "n":  "The Moon is much smaller than the Earth."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Light travels faster than sound.",
+                  "Sound cannot travel through the vacuum of space.",
+                  "During a storm, you hear thunder before you see the lightning."
+              ],
+        "lie":  2,
+        "n":  "You see lightning first, because light is faster than sound."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Plants release methane during photosynthesis.",
+                  "Plants take in carbon dioxide for photosynthesis.",
+                  "Humans need oxygen to breathe."
+              ],
+        "lie":  0,
+        "n":  "Plants release oxygen during photosynthesis."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The chemical symbol for gold is Au.",
+                  "The chemical symbol for silver is Si.",
+                  "The chemical symbol for sodium is Na."
+              ],
+        "lie":  1,
+        "n":  "Silver is Ag. Si is silicon."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Water is made of hydrogen and oxygen.",
+                  "Diamonds are made of carbon.",
+                  "Table salt is made of sodium and potassium."
+              ],
+        "lie":  2,
+        "n":  "Table salt is sodium and chlorine."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "A rainbow appears in the sky on the same side as the Sun.",
+                  "Rainbows appear when sunlight shines through raindrops.",
+                  "The outer arc of a main rainbow is red."
+              ],
+        "lie":  0,
+        "n":  "A rainbow appears opposite the Sun."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Mercury is the closest planet to the Sun.",
+                  "Mars is known as the Blue Planet.",
+                  "Jupiter is the largest planet in our solar system."
+              ],
+        "lie":  1,
+        "n":  "Earth is the Blue Planet. Mars is the Red Planet."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Bats are mammals.",
+                  "Whales breathe air with lungs.",
+                  "Dolphins are fish."
+              ],
+        "lie":  2,
+        "n":  "Dolphins are mammals."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Ants have eight legs.",
+                  "Spiders have eight legs.",
+                  "Insects have six legs."
+              ],
+        "lie":  0,
+        "n":  "Ants are insects with six legs."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Honey bees make honey.",
+                  "Worker honey bees are male.",
+                  "Honey bees can communicate by dancing."
+              ],
+        "lie":  1,
+        "n":  "Worker honey bees are female."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Ice floats on liquid water.",
+                  "Most of an iceberg sits below the water surface.",
+                  "Ice is denser than liquid water."
+              ],
+        "lie":  2,
+        "n":  "Ice is less dense than water, so it floats."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "In a vacuum, a feather falls slower than a hammer.",
+                  "The Moon has weaker gravity than the Earth.",
+                  "Isaac Newton formulated the law of universal gravitation."
+              ],
+        "lie":  0,
+        "n":  "In a vacuum, both fall at the same rate."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Iron is attracted to magnets.",
+                  "Like magnetic poles attract each other.",
+                  "Every magnet has a north and a south pole."
+              ],
+        "lie":  1,
+        "n":  "Like poles repel. Opposite poles attract."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Lava is molten rock.",
+                  "The Hawaiian Islands were built by volcanoes.",
+                  "Mount Everest is a volcano."
+              ],
+        "lie":  2,
+        "n":  "Everest is a fold mountain, not a volcano."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Tsunamis are caused mainly by strong winds.",
+                  "Seismographs measure earthquakes.",
+                  "Earth has a liquid outer core."
+              ],
+        "lie":  0,
+        "n":  "Tsunamis are usually caused by undersea earthquakes."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Snow is made of frozen water.",
+                  "Every snowflake has eight arms.",
+                  "Fresh snow reflects most sunlight."
+              ],
+        "lie":  1,
+        "n":  "Snowflakes typically have six arms."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Sahara Desert is in Africa.",
+                  "Camels have three eyelids.",
+                  "The Sahara Desert is in South America."
+              ],
+        "lie":  2,
+        "n":  "The Sahara is in northern Africa."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "An adult human has only 106 bones.",
+                  "The human heart pumps blood around the body.",
+                  "An adult human has 206 bones."
+              ],
+        "lie":  0,
+        "n":  "An adult human has 206 bones."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Frogs start life as tadpoles.",
+                  "Frogs are reptiles.",
+                  "Many frogs absorb water through their skin."
+              ],
+        "lie":  1,
+        "n":  "Frogs are amphibians."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Penguins cannot fly.",
+                  "Most penguin species live in the Southern Hemisphere.",
+                  "Penguins naturally live at the North Pole."
+              ],
+        "lie":  2,
+        "n":  "Penguins live in the south. Polar bears live in the Arctic."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The lion is the fastest land animal.",
+                  "The African elephant is the largest living land animal.",
+                  "The giraffe is the tallest living animal."
+              ],
+        "lie":  0,
+        "n":  "The cheetah is the fastest land animal."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Saturn is famous for its bright rings.",
+                  "Earth has two natural moons.",
+                  "Earth has one natural moon."
+              ],
+        "lie":  1,
+        "n":  "Earth has one natural moon."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Rain falls from clouds.",
+                  "Fog is basically a cloud at ground level.",
+                  "Clouds are made mainly of smoke."
+              ],
+        "lie":  2,
+        "n":  "Clouds are made of tiny water droplets or ice crystals."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Hurricanes form over cold land.",
+                  "Tornadoes are rotating columns of air.",
+                  "Hurricanes get their energy from warm ocean water."
+              ],
+        "lie":  0,
+        "n":  "Hurricanes form over warm ocean water."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "A barometer measures air pressure.",
+                  "A thermometer measures rainfall.",
+                  "A thermometer measures temperature."
+              ],
+        "lie":  1,
+        "n":  "A rain gauge measures rainfall."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Sun rises in the east.",
+                  "The Earth spins once about every 24 hours.",
+                  "The Sun orbits the Earth."
+              ],
+        "lie":  2,
+        "n":  "The Earth orbits the Sun."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Seasons happen because Earth moves closer to the Sun in summer.",
+                  "Earth\u0027s tilted axis causes the seasons.",
+                  "When it is summer in the north, it is winter in the south."
+              ],
+        "lie":  0,
+        "n":  "Seasons come from Earth\u0027s axial tilt, not distance."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Air contains about 21 percent oxygen.",
+                  "Air is mostly oxygen.",
+                  "Air contains a small amount of carbon dioxide."
+              ],
+        "lie":  1,
+        "n":  "Air is about 78 percent nitrogen."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Butterflies taste with their feet.",
+                  "A caterpillar becomes a butterfly or moth.",
+                  "Silk comes from the cocoon of a beetle."
+              ],
+        "lie":  2,
+        "n":  "Silk comes from silkworm moth cocoons."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Humans and Tyrannosaurus rex lived at the same time.",
+                  "Fossils are preserved remains or traces of ancient life.",
+                  "Dinosaurs other than birds are extinct."
+              ],
+        "lie":  0,
+        "n":  "T. rex died out about 66 million years ago, long before humans."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Iron rusts when exposed to water and oxygen.",
+                  "Gold rusts quickly in damp air.",
+                  "Copper roofs slowly turn green over time."
+              ],
+        "lie":  1,
+        "n":  "Gold does not rust."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Moon causes ocean tides.",
+                  "The Moon is covered in craters.",
+                  "The Moon makes its own light."
+              ],
+        "lie":  2,
+        "n":  "The Moon reflects sunlight."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Leaves are green because of iron.",
+                  "Plant roots absorb water from soil.",
+                  "Leaves are usually green because of chlorophyll."
+              ],
+        "lie":  0,
+        "n":  "Leaves are green because of chlorophyll."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Sharks are fish.",
+                  "Shark skeletons are made of bone.",
+                  "Sharks replace lost teeth throughout life."
+              ],
+        "lie":  1,
+        "n":  "Shark skeletons are made of cartilage."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Copper conducts electricity well.",
+                  "Rubber is an electrical insulator.",
+                  "Rubber is a good conductor of electricity."
+              ],
+        "lie":  2,
+        "n":  "Rubber is an insulator."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Atlantic is the largest ocean.",
+                  "The Pacific is the largest ocean.",
+                  "Mount Everest is the highest mountain above sea level."
+              ],
+        "lie":  0,
+        "n":  "The Pacific is the largest ocean."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Koalas eat mostly eucalyptus leaves.",
+                  "Koalas are a type of bear.",
+                  "Koalas carry their babies in pouches."
+              ],
+        "lie":  1,
+        "n":  "Koalas are marsupials, not bears."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The ostrich is the largest living bird.",
+                  "Ostriches cannot fly.",
+                  "Ostriches bury their heads in sand when scared."
+              ],
+        "lie":  2,
+        "n":  "They don\u0027t. That\u0027s a myth."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Fire can burn without any oxygen.",
+                  "Fire needs oxygen to burn.",
+                  "Water can put out most ordinary fires."
+              ],
+        "lie":  0,
+        "n":  "Fire needs oxygen to burn."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Venus rotates in the opposite direction to most planets.",
+                  "Mercury is the hottest planet in the solar system.",
+                  "Venus is hotter than Mercury, though farther from the Sun."
+              ],
+        "lie":  1,
+        "n":  "Venus is the hottest planet."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Diamond is made of carbon.",
+                  "Graphite, used in pencils, is also pure carbon.",
+                  "Graphite is harder than diamond."
+              ],
+        "lie":  2,
+        "n":  "Diamond is harder than graphite."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Argon is a halogen.",
+                  "Neon signs glow red-orange.",
+                  "Noble gases rarely react with other elements."
+              ],
+        "lie":  0,
+        "n":  "Argon is a noble gas."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Pure water has a pH of 7.",
+                  "Baking soda is strongly acidic.",
+                  "Lemon juice is acidic."
+              ],
+        "lie":  1,
+        "n":  "Baking soda is mildly basic."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Sound travels faster in water than in air.",
+                  "A light-year measures distance, not time.",
+                  "Sunlight takes about eight hours to reach Earth."
+              ],
+        "lie":  2,
+        "n":  "Sunlight takes about eight minutes to reach Earth."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Octopuses have only one heart.",
+                  "Octopuses have three hearts.",
+                  "Octopus blood is blue because it contains copper."
+              ],
+        "lie":  0,
+        "n":  "Octopuses have three hearts."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Honey can last thousands of years without spoiling.",
+                  "Goldfish have a three-second memory.",
+                  "Wombat droppings are cube-shaped."
+              ],
+        "lie":  1,
+        "n":  "Goldfish can remember things for months."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Lightning can strike the same place twice.",
+                  "Thunder is caused by rapidly heated air expanding.",
+                  "Lightning never strikes the same place twice."
+              ],
+        "lie":  2,
+        "n":  "It often does, like the Empire State Building."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Liquid water is densest at exactly 0 degrees Celsius.",
+                  "Absolute zero is about minus 273 degrees Celsius.",
+                  "Temperatures on the Kelvin scale never go below zero."
+              ],
+        "lie":  0,
+        "n":  "Water is densest at about 4 degrees Celsius."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Bananas contain potassium.",
+                  "Bananas are slightly radioactive because of uranium.",
+                  "Potassium-40 is a naturally occurring radioactive isotope."
+              ],
+        "lie":  1,
+        "n":  "Bananas\u0027 faint radioactivity comes from potassium-40."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Olympus Mons on Mars is the largest known volcano in the solar system.",
+                  "Saturn is less dense than water.",
+                  "The Great Red Spot is a storm on Saturn."
+              ],
+        "lie":  2,
+        "n":  "The Great Red Spot is on Jupiter."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The peregrine falcon is a kind of owl.",
+                  "The peregrine falcon is the fastest animal in a dive.",
+                  "Sloths move very slowly."
+              ],
+        "lie":  0,
+        "n":  "The peregrine falcon is a falcon, not an owl."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Tardigrades have survived exposure to outer space.",
+                  "Tardigrades are a kind of beetle.",
+                  "Tardigrades are about half a millimeter long."
+              ],
+        "lie":  1,
+        "n":  "Tardigrades are microscopic animals, not insects."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Atacama Desert is in Chile.",
+                  "Some parts of the Atacama go years without rain.",
+                  "The Atacama Desert is in Mongolia."
+              ],
+        "lie":  2,
+        "n":  "The Atacama Desert is in Chile."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Auroras are caused by moonlight reflecting off ice.",
+                  "Auroras are caused by solar particles hitting the atmosphere.",
+                  "The southern lights are called aurora australis."
+              ],
+        "lie":  0,
+        "n":  "Auroras come from solar particles hitting the atmosphere."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Petrichor is the smell of rain on dry soil.",
+                  "Petrichor is the name of a type of cloud.",
+                  "The word petrichor was coined in 1964."
+              ],
+        "lie":  1,
+        "n":  "Petrichor is the smell of rain on dry earth."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Hydrogen is the most abundant element in the universe.",
+                  "Helium is the second most abundant element in the universe.",
+                  "Oxygen is the most abundant element in the universe."
+              ],
+        "lie":  2,
+        "n":  "Hydrogen is the most abundant."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Neutrons carry a positive charge.",
+                  "Electrons carry a negative charge.",
+                  "Atoms are mostly empty space."
+              ],
+        "lie":  0,
+        "n":  "Neutrons have no charge."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Moon is slowly drifting away from Earth.",
+                  "The Moon is slowly moving closer to Earth.",
+                  "The Moon always shows the same face to Earth."
+              ],
+        "lie":  1,
+        "n":  "The Moon is drifting away by a few centimeters a year."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Coast redwoods are the tallest trees on Earth.",
+                  "Baobab trees store water in their trunks.",
+                  "Baobabs are the tallest trees on Earth."
+              ],
+        "lie":  2,
+        "n":  "Coast redwoods are the tallest trees."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Most weather happens in the mesosphere.",
+                  "Weather happens mostly in the troposphere.",
+                  "The ozone layer sits in the stratosphere."
+              ],
+        "lie":  0,
+        "n":  "Most weather happens in the troposphere."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Marble is a metamorphic rock.",
+                  "Granite is a sedimentary rock.",
+                  "Granite is an igneous rock."
+              ],
+        "lie":  1,
+        "n":  "Granite is an igneous rock."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Fireflies make light through a chemical reaction.",
+                  "Firefly light gives off almost no heat.",
+                  "Fireflies glow because they burn tiny amounts of fuel."
+              ],
+        "lie":  2,
+        "n":  "Firefly light comes from a chemical reaction, not burning."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Bees see the color red better than any other color.",
+                  "Many flowers have patterns visible in ultraviolet light.",
+                  "Bees can see ultraviolet light."
+              ],
+        "lie":  0,
+        "n":  "Bees see red poorly but can see ultraviolet."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Dry ice is solid carbon dioxide.",
+                  "Dry ice is frozen water mixed with salt.",
+                  "Dry ice turns directly from solid to gas."
+              ],
+        "lie":  1,
+        "n":  "Dry ice is solid carbon dioxide."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Horseshoe crab blood is blue.",
+                  "Horseshoe crab blood is used to test medicines for bacteria.",
+                  "Horseshoe crabs are close relatives of true crabs."
+              ],
+        "lie":  2,
+        "n":  "They are closer to spiders than to crabs."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Venus flytraps are native to Australia.",
+                  "Venus flytraps are carnivorous plants.",
+                  "A Venus flytrap closes after its trigger hairs are touched twice."
+              ],
+        "lie":  0,
+        "n":  "They are native to the Carolinas in the USA."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Hail forms in thunderstorms.",
+                  "Hail forms only in winter.",
+                  "Hailstones grow in layers of ice."
+              ],
+        "lie":  1,
+        "n":  "Hail forms in thunderstorms, often in warm weather."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Average ocean water is about 3.5 percent salt.",
+                  "Salt water freezes at a lower temperature than fresh water.",
+                  "The Dead Sea is a freshwater lake."
+              ],
+        "lie":  2,
+        "n":  "The Dead Sea is extremely salty."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Mushrooms make their food by photosynthesis.",
+                  "Mushrooms are fungi.",
+                  "Fungi are more closely related to animals than to plants."
+              ],
+        "lie":  0,
+        "n":  "Mushrooms cannot photosynthesize."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Camels have three eyelids on each eye.",
+                  "Camel humps store water.",
+                  "The dromedary camel has one hump."
+              ],
+        "lie":  1,
+        "n":  "Camel humps store fat."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Sun holds over 99 percent of the solar system\u0027s mass.",
+                  "The Sun is mostly hydrogen and helium.",
+                  "The Sun is mostly molten iron."
+              ],
+        "lie":  2,
+        "n":  "The Sun is mostly hydrogen and helium."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Electric eels live in Africa.",
+                  "Electric eels are not true eels.",
+                  "Electric eels can produce over 500 volts."
+              ],
+        "lie":  0,
+        "n":  "Electric eels live in South America."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Sirius is the brightest star in the night sky.",
+                  "Polaris is the brightest star in the night sky.",
+                  "Polaris sits near the north celestial pole."
+              ],
+        "lie":  1,
+        "n":  "Sirius is the brightest."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Hummingbirds can hover in place.",
+                  "Kiwi birds have nostrils at the tip of the beak.",
+                  "Kiwis are native to Australia."
+              ],
+        "lie":  2,
+        "n":  "Kiwis are native to New Zealand."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Wood frogs survive winter by migrating south.",
+                  "Wood frogs can survive being frozen solid.",
+                  "Lightning striking sand can create glassy tubes called fulgurites."
+              ],
+        "lie":  0,
+        "n":  "They freeze solid and thaw in spring."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Tungsten has the highest melting point of any metal.",
+                  "Gallium melts at about 90 degrees Celsius.",
+                  "Bromine is liquid at room temperature."
+              ],
+        "lie":  1,
+        "n":  "Gallium melts near 30 degrees, even in your hand."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Uranus is tilted about 98 degrees on its side.",
+                  "Neptune\u0027s existence was predicted by math before it was seen.",
+                  "A day on Venus is shorter than its year."
+              ],
+        "lie":  2,
+        "n":  "A Venus day is longer than its year."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The coelacanth was rediscovered in 1838.",
+                  "The coelacanth was thought extinct until 1938.",
+                  "Coelacanths give birth to live young."
+              ],
+        "lie":  0,
+        "n":  "It was rediscovered in 1938."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Cats cannot taste sweetness.",
+                  "Giraffes have far more neck bones than humans.",
+                  "Cheetahs cannot fully retract their claws."
+              ],
+        "lie":  1,
+        "n":  "Giraffes have seven neck bones, like humans."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Himalayas rose when India collided with Asia.",
+                  "The summit of Mount Everest is marine limestone.",
+                  "The summit of Mount Everest is volcanic basalt."
+              ],
+        "lie":  2,
+        "n":  "It is marine limestone."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Water\u0027s triple point is exactly 10 degrees Celsius.",
+                  "Water boils at about 70 degrees Celsius on Everest\u0027s summit.",
+                  "Water\u0027s triple point is about 0.01 degrees Celsius."
+              ],
+        "lie":  0,
+        "n":  "It is about 0.01 degrees Celsius."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Axolotls can regrow lost limbs.",
+                  "Axolotls are native to Japan.",
+                  "Axolotls originate in Lake Xochimilco."
+              ],
+        "lie":  1,
+        "n":  "Axolotls are native to Mexico."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The pistol shrimp\u0027s snapping claw creates a cavitation bubble.",
+                  "Mantis shrimp have at least twelve types of color receptors.",
+                  "Pistol shrimp are about one meter long."
+              ],
+        "lie":  2,
+        "n":  "Pistol shrimp are only a few centimeters long."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Marie Curie won both her Nobel Prizes in physics.",
+                  "Marie Curie won a Nobel Prize in Physics.",
+                  "Marie Curie won a Nobel Prize in Chemistry."
+              ],
+        "lie":  0,
+        "n":  "She won in physics and in chemistry."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Lake Vostok lies under over three kilometers of ice.",
+                  "Lake Vostok is under Greenland\u0027s ice.",
+                  "Lake Vostok is in Antarctica."
+              ],
+        "lie":  1,
+        "n":  "It lies beneath Antarctic ice."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Violet light scatters more than blue light.",
+                  "Sunsets look red because sunlight passes through more air.",
+                  "The sky is blue because it reflects the oceans."
+              ],
+        "lie":  2,
+        "n":  "Air molecules scatter blue light."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Bamboo is a type of tree.",
+                  "Some bamboo species grow nearly a meter in a day.",
+                  "Bamboo belongs to the grass family."
+              ],
+        "lie":  0,
+        "n":  "Bamboo is a giant grass."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Platypuses lay eggs.",
+                  "Adult platypuses have sharp teeth.",
+                  "Male platypuses have a venomous spur."
+              ],
+        "lie":  1,
+        "n":  "Adult platypuses have no teeth, only grinding pads."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Carbon-14 dating works on remains up to about 50,000 years old.",
+                  "Carbon-14 has a half-life of about 5,730 years.",
+                  "Carbon-14 has a half-life of about 57 years."
+              ],
+        "lie":  2,
+        "n":  "Its half-life is about 5,730 years."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Pando is in Maine.",
+                  "Pando is a single clonal colony of quaking aspen.",
+                  "A honey fungus in Oregon covers over nine square kilometers."
+              ],
+        "lie":  0,
+        "n":  "Pando is in Utah."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Saturn\u0027s moon Titan has a thicker atmosphere than Earth.",
+                  "Titan\u0027s lakes are made of liquid water.",
+                  "Titan has lakes of liquid methane and ethane."
+              ],
+        "lie":  1,
+        "n":  "They are liquid methane and ethane."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Chameleons can move their eyes independently.",
+                  "Chameleons shoot out their tongues extremely fast.",
+                  "Chameleons change color mainly to blend in."
+              ],
+        "lie":  2,
+        "n":  "Color change is mostly signaling and temperature control."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Sloths cannot swim.",
+                  "Sloths descend from trees about once a week.",
+                  "Algae grow in sloth fur."
+              ],
+        "lie":  0,
+        "n":  "Sloths are good swimmers."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Challenger Deep is about 11 kilometers deep.",
+                  "Challenger Deep is in the Atlantic Ocean.",
+                  "Pressure at Challenger Deep exceeds 1,000 atmospheres."
+              ],
+        "lie":  1,
+        "n":  "It is in the Pacific Ocean."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Dung beetles can navigate using the Milky Way.",
+                  "Bombardier beetles spray near-boiling chemicals.",
+                  "Bombardier beetles spray near-freezing acid."
+              ],
+        "lie":  2,
+        "n":  "Their spray is nearly boiling."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The speed of light is exactly 300,000,000 meters per second.",
+                  "The metre is defined using the speed of light.",
+                  "Light moves at 299,792,458 meters per second in a vacuum."
+              ],
+        "lie":  0,
+        "n":  "It is 299,792,458 meters per second."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Crows can recognize individual human faces.",
+                  "Crows are the only animals known to use tools.",
+                  "New Caledonian crows make tools."
+              ],
+        "lie":  1,
+        "n":  "Chimpanzees, otters and octopuses also use tools."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Helium is the second lightest element.",
+                  "Helium was found in the Sun\u0027s spectrum in 1868.",
+                  "Helium was discovered on Earth before the Sun."
+              ],
+        "lie":  2,
+        "n":  "It was detected on the Sun first."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Cathedral glass is thick at the bottom because glass flows.",
+                  "Old cathedral windows were thick at the bottom due to making methods.",
+                  "Glass is an amorphous solid."
+              ],
+        "lie":  0,
+        "n":  "It results from how panes were made, not flow."
+    }
+]

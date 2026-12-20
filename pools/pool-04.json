@@ -1,0 +1,1002 @@
+﻿[
+    {
+        "d":  "easy",
+        "s":  [
+                  "Octopuses have six hearts.",
+                  "Octopuses have blue blood.",
+                  "A group of lions is called a pride."
+              ],
+        "lie":  0,
+        "n":  "Octopuses have three hearts."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Giraffes have seven neck bones, the same number as humans.",
+                  "Polar bears live at the South Pole.",
+                  "Kangaroos carry their young in pouches."
+              ],
+        "lie":  1,
+        "n":  "Polar bears live in the Arctic, not Antarctica."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Bats are mammals.",
+                  "Dolphins breathe air through a blowhole.",
+                  "Whales are fish."
+              ],
+        "lie":  2,
+        "n":  "Whales are mammals, not fish."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Spiders are insects.",
+                  "Ants live in colonies.",
+                  "Honeybees make honey."
+              ],
+        "lie":  0,
+        "n":  "Spiders are arachnids, not insects."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "A baby swan is called a cygnet.",
+                  "A baby goat is called a puppy.",
+                  "A baby cow is called a calf."
+              ],
+        "lie":  1,
+        "n":  "A baby goat is called a kid."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Cheetahs are the fastest land animals.",
+                  "Sloths move very slowly.",
+                  "Penguins can fly short distances."
+              ],
+        "lie":  2,
+        "n":  "Penguins cannot fly."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Tadpoles grow into lizards.",
+                  "Caterpillars turn into butterflies.",
+                  "Salmon swim upstream to lay their eggs."
+              ],
+        "lie":  0,
+        "n":  "Tadpoles grow into frogs or toads."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Elephants are the largest living land animals.",
+                  "Camels store water in their humps.",
+                  "Owls can turn their heads far around."
+              ],
+        "lie":  1,
+        "n":  "Camel humps store fat, not water."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Sharks have skeletons made of cartilage.",
+                  "Sea turtles breathe air.",
+                  "Sea turtles lay their eggs underwater."
+              ],
+        "lie":  2,
+        "n":  "Sea turtles lay their eggs on land."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Koalas are a type of bear.",
+                  "Pandas eat mostly bamboo.",
+                  "Koalas sleep many hours a day."
+              ],
+        "lie":  0,
+        "n":  "Koalas are marsupials, not bears."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Zebras have stripes, and no two zebras look exactly alike.",
+                  "Flamingo chicks are born bright pink.",
+                  "Flamingos get their pink color from their food."
+              ],
+        "lie":  1,
+        "n":  "Flamingo chicks are born gray."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Chameleons can change their color.",
+                  "Frogs can absorb water through their skin.",
+                  "Snakes blink often to clean their eyes."
+              ],
+        "lie":  2,
+        "n":  "Snakes have no eyelids and cannot blink."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Dogs see only in black and white.",
+                  "Every dog has a unique nose print.",
+                  "Pigs can swim."
+              ],
+        "lie":  0,
+        "n":  "Dogs see some colors, mainly blues and yellows."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Bees communicate by dancing.",
+                  "Worker honeybees are all male.",
+                  "Butterflies have tiny scales on their wings."
+              ],
+        "lie":  1,
+        "n":  "Worker honeybees are all female."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Ostriches are the largest living birds.",
+                  "Eagles have excellent eyesight.",
+                  "Ostriches bury their heads in sand when scared."
+              ],
+        "lie":  2,
+        "n":  "Ostriches do not bury their heads in sand."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Only male mosquitoes bite people.",
+                  "Ladybugs are beetles.",
+                  "Fireflies make their own light."
+              ],
+        "lie":  0,
+        "n":  "Only female mosquitoes bite people."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Plants make food using sunlight.",
+                  "Plants take in oxygen to carry out photosynthesis.",
+                  "Rice is a type of grass."
+              ],
+        "lie":  1,
+        "n":  "Plants take in carbon dioxide for photosynthesis."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Bamboo is a type of grass.",
+                  "Cacti store water in their stems.",
+                  "Cacti have no roots at all."
+              ],
+        "lie":  2,
+        "n":  "Cacti have shallow roots that spread wide."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Banana plants are tall trees with wooden trunks.",
+                  "Apples float in water.",
+                  "Tomatoes are botanically fruits."
+              ],
+        "lie":  0,
+        "n":  "Banana plants are giant herbs, not trees."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Venus flytraps catch insects.",
+                  "Venus flytraps grow naturally in the Amazon.",
+                  "Pumpkins are a type of squash."
+              ],
+        "lie":  1,
+        "n":  "Venus flytraps are native to the Carolinas in the USA."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Oak trees grow from acorns.",
+                  "Potatoes grow underground.",
+                  "Strawberry seeds are all inside the fruit."
+              ],
+        "lie":  2,
+        "n":  "Strawberry seeds sit on the outside of the fruit."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Peanuts are true nuts.",
+                  "Mushrooms are fungi, not plants.",
+                  "Maple syrup comes from tree sap."
+              ],
+        "lie":  0,
+        "n":  "Peanuts are legumes, not true nuts."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Coffee beans are seeds.",
+                  "Vanilla comes from the bark of a tree.",
+                  "Chocolate comes from cacao seeds."
+              ],
+        "lie":  1,
+        "n":  "Vanilla comes from orchid seed pods."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Leaves are green because of chlorophyll.",
+                  "Onions can make people cry when cut.",
+                  "Tree age is counted by the number of branches."
+              ],
+        "lie":  2,
+        "n":  "Tree age is counted by trunk rings."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Indian Ocean is the smallest ocean.",
+                  "The Pacific is the largest ocean.",
+                  "Oceans cover about 70 percent of Earth."
+              ],
+        "lie":  0,
+        "n":  "The Arctic Ocean is the smallest ocean."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Seawater is salty.",
+                  "Ocean tides are mostly caused by the wind.",
+                  "Ocean tides are mostly caused by the Moon."
+              ],
+        "lie":  1,
+        "n":  "Ocean tides are mostly caused by the Moon\u0027s gravity."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Corals are animals.",
+                  "The Great Barrier Reef lies off the coast of Australia.",
+                  "Coral reefs cover most of the ocean floor."
+              ],
+        "lie":  2,
+        "n":  "Coral reefs cover less than one percent of the ocean floor."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Mariana Trench is in the Atlantic Ocean.",
+                  "Starfish are not fish.",
+                  "The Mariana Trench is in the Pacific Ocean."
+              ],
+        "lie":  0,
+        "n":  "The Mariana Trench is in the Pacific Ocean."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Blue whales are the largest animals known to have lived.",
+                  "Great white sharks are the largest fish.",
+                  "Seahorse fathers carry the babies."
+              ],
+        "lie":  1,
+        "n":  "Whale sharks are the largest fish."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Lobsters are brownish-green and turn red when cooked.",
+                  "Pufferfish inflate when threatened.",
+                  "Clownfish live among sea urchins."
+              ],
+        "lie":  2,
+        "n":  "Clownfish live among sea anemones."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The Sun is a planet.",
+                  "The Sun is a star.",
+                  "Earth orbits the Sun."
+              ],
+        "lie":  0,
+        "n":  "The Sun is a star, not a planet."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Mars is called the Red Planet.",
+                  "Venus is the closest planet to the Sun.",
+                  "Jupiter is the largest planet."
+              ],
+        "lie":  1,
+        "n":  "Mercury is the closest planet to the Sun."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Saturn has rings.",
+                  "Apollo 11 landed on the Moon in 1969.",
+                  "Buzz Aldrin was the first person on the Moon."
+              ],
+        "lie":  2,
+        "n":  "Neil Armstrong was the first person on the Moon."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Sputnik was launched by the United States.",
+                  "Yuri Gagarin was the first human in space.",
+                  "The Milky Way is a galaxy."
+              ],
+        "lie":  0,
+        "n":  "Sputnik was launched by the Soviet Union."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Sunlight takes about eight minutes to reach Earth.",
+                  "Shooting stars are real stars falling to Earth.",
+                  "Comets have tails."
+              ],
+        "lie":  1,
+        "n":  "Shooting stars are meteors, small bits of rock."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Astronauts float because they are in free fall.",
+                  "The Moon reflects sunlight.",
+                  "The Moon makes its own light."
+              ],
+        "lie":  2,
+        "n":  "The Moon only reflects sunlight."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "Adults have 306 bones.",
+                  "The heart pumps blood around the body.",
+                  "Adults have 206 bones."
+              ],
+        "lie":  0,
+        "n":  "Adults have 206 bones."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The skin is the body\u0027s largest organ.",
+                  "The liver is the body\u0027s largest organ.",
+                  "Babies are born with more bones than adults have."
+              ],
+        "lie":  1,
+        "n":  "The skin is the body\u0027s largest organ."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The femur is the longest bone in the body.",
+                  "Adults have 32 teeth.",
+                  "Children have 32 baby teeth."
+              ],
+        "lie":  2,
+        "n":  "Children have 20 baby teeth."
+    },
+    {
+        "d":  "easy",
+        "s":  [
+                  "The heart has three chambers.",
+                  "The heart has four chambers.",
+                  "Hair is made of keratin."
+              ],
+        "lie":  0,
+        "n":  "The heart has four chambers."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Wombats produce cube-shaped droppings.",
+                  "Wombats are native to South America.",
+                  "A group of owls is called a parliament."
+              ],
+        "lie":  1,
+        "n":  "Wombats are native to Australia."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Axolotls can regrow lost limbs.",
+                  "Axolotls are native to Mexico.",
+                  "Axolotls are a kind of fish."
+              ],
+        "lie":  2,
+        "n":  "Axolotls are salamanders."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Hummingbirds live only in Africa.",
+                  "Hummingbirds can fly backward.",
+                  "Crows can recognize individual human faces."
+              ],
+        "lie":  0,
+        "n":  "Hummingbirds live only in the Americas."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Starfish can regrow lost arms.",
+                  "Starfish move using tiny jets of air.",
+                  "Starfish have no brain."
+              ],
+        "lie":  1,
+        "n":  "Starfish move using water-powered tube feet."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Mantis shrimp can punch extremely fast.",
+                  "Snapping shrimp stun prey with a bubble blast.",
+                  "Mantis shrimp have only three types of color receptors."
+              ],
+        "lie":  2,
+        "n":  "Mantis shrimp have 12 to 16 types of color receptors."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Tiger stripes are only in the fur.",
+                  "Cheetahs purr but cannot roar.",
+                  "Tigers are the largest living cat species."
+              ],
+        "lie":  0,
+        "n":  "Tiger skin is striped too."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Sloths come down from trees about once a week.",
+                  "Sloths are closely related to monkeys.",
+                  "Sloths have very slow digestion."
+              ],
+        "lie":  1,
+        "n":  "Sloths are related to anteaters and armadillos."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Platypuses lay eggs.",
+                  "Echidnas lay eggs.",
+                  "Platypuses are native to New Zealand."
+              ],
+        "lie":  2,
+        "n":  "Platypuses are native to eastern Australia."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Elephant pregnancy lasts about 12 months.",
+                  "Elephants cannot jump.",
+                  "Elephants have large, sensitive trunks."
+              ],
+        "lie":  0,
+        "n":  "Elephant pregnancy lasts about 22 months."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Narwhal tusks are actually teeth.",
+                  "Narwhals live in the Antarctic.",
+                  "Orcas are a type of dolphin."
+              ],
+        "lie":  1,
+        "n":  "Narwhals live in the Arctic."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Greenland sharks can live over 200 years.",
+                  "Greenland sharks swim slowly.",
+                  "Greenland sharks live in warm tropical reefs."
+              ],
+        "lie":  2,
+        "n":  "Greenland sharks live in cold Arctic and North Atlantic waters."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Horseshoe crabs are true crabs.",
+                  "Horseshoe crabs have blue blood.",
+                  "Horseshoe crabs are older than the dinosaurs."
+              ],
+        "lie":  0,
+        "n":  "Horseshoe crabs are closer to spiders than to crabs."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Giant sequoias are the largest trees by volume.",
+                  "Giant sequoias grow naturally in Scotland.",
+                  "Some bamboo grows nearly a meter in a day."
+              ],
+        "lie":  1,
+        "n":  "Giant sequoias grow naturally in California\u0027s Sierra Nevada."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The corpse flower smells like rotting flesh.",
+                  "The corpse flower is native to Sumatra.",
+                  "The corpse flower blooms every year."
+              ],
+        "lie":  2,
+        "n":  "The corpse flower blooms only rarely."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Pitcher plants snap shut like jaws.",
+                  "Sundews trap insects with sticky droplets.",
+                  "Pitcher plants trap insects in liquid-filled pits."
+              ],
+        "lie":  0,
+        "n":  "Pitcher plants use pitfall traps, not snapping jaws."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Bananas are botanically berries.",
+                  "Raspberries are botanically true berries.",
+                  "Avocados are botanically berries."
+              ],
+        "lie":  1,
+        "n":  "Raspberries are aggregate fruits, not true berries."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Chlorophyll absorbs mostly red and blue light.",
+                  "Plants use light energy to make sugar.",
+                  "Chlorophyll absorbs green light best."
+              ],
+        "lie":  2,
+        "n":  "Chlorophyll reflects green light."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Kelp is a type of fern.",
+                  "Giant kelp can grow about half a meter in a day.",
+                  "Giant kelp forms underwater forests."
+              ],
+        "lie":  0,
+        "n":  "Kelp is a brown alga, not a fern."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Sargasso Sea has no coastline.",
+                  "The Sargasso Sea is in the Indian Ocean.",
+                  "The Pacific Ring of Fire has many volcanoes."
+              ],
+        "lie":  1,
+        "n":  "The Sargasso Sea is in the North Atlantic."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The longest mountain range is underwater.",
+                  "Most ocean waves are caused by wind.",
+                  "Most volcanic eruptions happen on land."
+              ],
+        "lie":  2,
+        "n":  "Most volcanic eruptions happen under the sea."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Tsunamis are caused by the tides.",
+                  "Tsunamis are mostly caused by undersea earthquakes.",
+                  "Deep-sea water is very cold."
+              ],
+        "lie":  0,
+        "n":  "Tsunamis are not caused by tides."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Anglerfish use a glowing lure to attract prey.",
+                  "Anglerfish live on shallow coral reefs.",
+                  "Many deep-sea animals make their own light."
+              ],
+        "lie":  1,
+        "n":  "Anglerfish live in the deep sea."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "A day on Venus is longer than its year.",
+                  "Venus spins backward compared with most planets.",
+                  "Venus is hottest because it is closest to the Sun."
+              ],
+        "lie":  2,
+        "n":  "Mercury is closest to the Sun; Venus is hottest due to its thick atmosphere."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Saturn\u0027s rings are solid disks.",
+                  "Jupiter\u0027s Great Red Spot is a giant storm.",
+                  "Jupiter has dozens of moons."
+              ],
+        "lie":  0,
+        "n":  "Saturn\u0027s rings are made of ice and rock chunks."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Olympus Mons is the tallest volcano known in the solar system.",
+                  "Olympus Mons is on Venus.",
+                  "Mars has two moons, Phobos and Deimos."
+              ],
+        "lie":  1,
+        "n":  "Olympus Mons is on Mars."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Moon footprints can last a very long time.",
+                  "The Moon is slowly drifting away from Earth.",
+                  "Moon gravity is about half of Earth\u0027s."
+              ],
+        "lie":  2,
+        "n":  "Moon gravity is about one sixth of Earth\u0027s."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The Sun holds about half the solar system\u0027s mass.",
+                  "The Sun holds most of the solar system\u0027s mass.",
+                  "Neutron stars are extremely dense."
+              ],
+        "lie":  0,
+        "n":  "The Sun holds about 99.8 percent of the solar system\u0027s mass."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Uranus spins on its side.",
+                  "Titan is a moon of Jupiter.",
+                  "Titan has lakes of liquid methane."
+              ],
+        "lie":  1,
+        "n":  "Titan is a moon of Saturn."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "A light-year measures distance.",
+                  "Proxima Centauri is the closest known star to the Sun.",
+                  "A light-year measures time."
+              ],
+        "lie":  2,
+        "n":  "A light-year measures distance, not time."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "A lunar eclipse happens when the Moon is between Earth and Sun.",
+                  "A solar eclipse happens when the Moon blocks the Sun.",
+                  "The Moon orbits Earth."
+              ],
+        "lie":  0,
+        "n":  "A lunar eclipse happens when Earth is between the Sun and Moon."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Mature red blood cells have no nucleus.",
+                  "Mature red blood cells have a large nucleus.",
+                  "Platelets help blood clot."
+              ],
+        "lie":  1,
+        "n":  "Mature red blood cells have no nucleus."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The liver can regrow after damage.",
+                  "The liver is the largest internal organ.",
+                  "The liver cannot regenerate."
+              ],
+        "lie":  2,
+        "n":  "The liver can regenerate."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The funny bone is the body\u0027s smallest bone.",
+                  "The funny bone is actually a nerve.",
+                  "Tooth enamel is the hardest substance in the body."
+              ],
+        "lie":  0,
+        "n":  "The funny bone is a nerve, not a bone."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "The brain uses about 20 percent of the body\u0027s energy.",
+                  "The brain uses about 2 percent of the body\u0027s energy.",
+                  "The brain has about 86 billion neurons."
+              ],
+        "lie":  1,
+        "n":  "The brain uses about 20 percent of the body\u0027s energy."
+    },
+    {
+        "d":  "medium",
+        "s":  [
+                  "Humans have three types of color-sensing cone cells.",
+                  "The retina lines the back of the eye.",
+                  "Humans have only two types of color-sensing cone cells."
+              ],
+        "lie":  2,
+        "n":  "Humans have three types of cone cells."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Lobsters breathe through lungs.",
+                  "Shrimp hearts sit near their heads.",
+                  "Lobsters can taste with their legs."
+              ],
+        "lie":  0,
+        "n":  "Lobsters breathe through gills."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Tardigrades can survive the vacuum of space.",
+                  "Tardigrades are about 5 centimeters long.",
+                  "Tardigrades have eight legs."
+              ],
+        "lie":  1,
+        "n":  "Tardigrades are about half a millimeter long."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Naked mole-rats rarely get cancer.",
+                  "Naked mole-rats live in underground colonies.",
+                  "Naked mole-rats are native to Australia."
+              ],
+        "lie":  2,
+        "n":  "Naked mole-rats are native to East Africa."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Arctic terns breed in Antarctica.",
+                  "Bar-tailed godwits can fly about 11,000 km nonstop.",
+                  "Arctic terns migrate between the Arctic and Antarctic."
+              ],
+        "lie":  0,
+        "n":  "Arctic terns breed in the Arctic."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Turritopsis jellyfish can revert to an earlier life stage.",
+                  "The immortal jellyfish is the size of a dinner plate.",
+                  "Box jellyfish have 24 eyes."
+              ],
+        "lie":  1,
+        "n":  "The immortal jellyfish is only a few millimeters wide."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Dragonflies existed before the dinosaurs.",
+                  "Dragonfly young live in water.",
+                  "Dragonflies sting with their tails."
+              ],
+        "lie":  2,
+        "n":  "Dragonflies cannot sting."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Rafflesia grows in the Amazon rainforest.",
+                  "Rafflesia produces the largest single flower.",
+                  "Rafflesia has no leaves, stems or roots."
+              ],
+        "lie":  0,
+        "n":  "Rafflesia grows in Southeast Asia."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Welwitschia has only two leaves.",
+                  "Welwitschia grows in the Gobi Desert.",
+                  "Some Welwitschia plants live over 1,000 years."
+              ],
+        "lie":  1,
+        "n":  "Welwitschia grows in the Namib Desert."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Some bristlecone pines are over 4,800 years old.",
+                  "Bristlecone pines grow in the western United States.",
+                  "Bristlecone pines live up to about 500 years."
+              ],
+        "lie":  2,
+        "n":  "Bristlecone pines can live over 4,800 years."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Fig trees are pollinated by beetles.",
+                  "Figs are actually inverted flower clusters.",
+                  "Fig wasps pollinate many fig trees."
+              ],
+        "lie":  0,
+        "n":  "Fig trees are pollinated by wasps."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Saturn is less dense than water.",
+                  "Saturn\u0027s hexagon storm is at its south pole.",
+                  "Saturn\u0027s north pole has a hexagon-shaped storm."
+              ],
+        "lie":  1,
+        "n":  "Saturn\u0027s hexagon storm is at its north pole."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Mercury has water ice in shadowed polar craters.",
+                  "Mercury is the smallest planet.",
+                  "Mercury has a thick atmosphere."
+              ],
+        "lie":  2,
+        "n":  "Mercury has almost no atmosphere."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Sun shines by burning fuel like a fire.",
+                  "The Sun fuses hydrogen into helium in its core.",
+                  "One solar day on Mercury lasts about 176 Earth days."
+              ],
+        "lie":  0,
+        "n":  "The Sun shines by nuclear fusion."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Kuiper Belt lies beyond Neptune.",
+                  "The asteroid belt lies between Earth and Mars.",
+                  "Ceres is the largest object in the asteroid belt."
+              ],
+        "lie":  1,
+        "n":  "The asteroid belt lies between Mars and Jupiter."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Hubble Space Telescope launched in 1990.",
+                  "Hubble orbits Earth.",
+                  "Hubble orbits the Moon."
+              ],
+        "lie":  2,
+        "n":  "Hubble orbits Earth, not the Moon."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Apollo 13 landed on the Moon.",
+                  "Apollo 17 was the last crewed Moon landing.",
+                  "Apollo 11\u0027s lunar module was named Eagle."
+              ],
+        "lie":  0,
+        "n":  "Apollo 13 aborted its landing after an explosion."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Seasons come from Earth\u0027s axial tilt.",
+                  "Earth is closest to the Sun in July.",
+                  "Earth\u0027s orbit is slightly oval."
+              ],
+        "lie":  1,
+        "n":  "Earth is closest to the Sun in early January."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Hydrothermal vents host life that runs on chemosynthesis.",
+                  "Black smokers are a kind of hydrothermal vent.",
+                  "Life at hydrothermal vents depends on sunlight."
+              ],
+        "lie":  2,
+        "n":  "Vent life depends on chemicals, not sunlight."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The Gulf Stream flows in the Pacific Ocean.",
+                  "The Gulf Stream helps warm Western Europe.",
+                  "The Antarctic Circumpolar Current circles Antarctica."
+              ],
+        "lie":  0,
+        "n":  "The Gulf Stream flows in the Atlantic Ocean."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Sperm whales can dive over 1,000 meters.",
+                  "Sperm whales have the smallest brain of any animal.",
+                  "Sperm whales hunt giant squid."
+              ],
+        "lie":  1,
+        "n":  "Sperm whales have the largest brain of any animal."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Corals are related to jellyfish.",
+                  "Coral polyps build reefs from limestone.",
+                  "Bleached corals are always dead."
+              ],
+        "lie":  2,
+        "n":  "Bleached corals can sometimes recover."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Adult red blood cells are made in the liver.",
+                  "Adult blood cells are made in bone marrow.",
+                  "The human body makes millions of red cells every second."
+              ],
+        "lie":  0,
+        "n":  "Adult red blood cells are made in bone marrow."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The cornea has no blood supply.",
+                  "The cornea is full of blood vessels.",
+                  "The cornea is clear."
+              ],
+        "lie":  1,
+        "n":  "The cornea has no blood vessels."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "Skin on the soles of the feet is the thickest.",
+                  "The skin is thinnest on the eyelids.",
+                  "Eyelid skin is the thickest on the body."
+              ],
+        "lie":  2,
+        "n":  "Eyelid skin is the thinnest on the body."
+    },
+    {
+        "d":  "hard",
+        "s":  [
+                  "The heart\u0027s pacemaker is in the brain stem.",
+                  "The heart\u0027s natural pacemaker is the sinoatrial node.",
+                  "The sinoatrial node sits in the right atrium."
+              ],
+        "lie":  0,
+        "n":  "The heart\u0027s pacemaker is the sinoatrial node."
+    }
+]

@@ -1,0 +1,1002 @@
+[
+ {
+  "d": "easy",
+  "s": [
+   "A volleyball team has eight players on the court at a time.",
+   "A standard basketball team has five players on the court at a time.",
+   "A soccer team fields eleven players, including the goalkeeper."
+  ],
+  "lie": 0,
+  "n": "A volleyball team has six players on the court."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The five Olympic rings are interlinked on the Olympic flag.",
+   "The Olympic flag shows seven interlinked rings.",
+   "The Summer Olympic Games are held every four years."
+  ],
+  "lie": 1,
+  "n": "The Olympic flag shows five rings."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "In golf, the player with the lowest score wins.",
+   "A standard golf course has 18 holes.",
+   "A birdie in golf means two strokes under par."
+  ],
+  "lie": 2,
+  "n": "A birdie is one stroke under par; two under is an eagle."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Titanic sank on a return trip from New York to Southampton.",
+   "The Titanic sank in 1912 after hitting an iceberg.",
+   "The 1997 film Titanic was directed by James Cameron."
+  ],
+  "lie": 0,
+  "n": "It sank on its maiden voyage from Southampton toward New York."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Wright brothers made their first powered flights in 1903.",
+   "The Wright brothers' first flights took place in Florida.",
+   "The Wright brothers ran a bicycle shop in Dayton, Ohio."
+  ],
+  "lie": 1,
+  "n": "Their first flights were at Kitty Hawk, North Carolina."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Harry Potter books were written by J.K. Rowling.",
+   "The main Harry Potter series has seven books.",
+   "The first Harry Potter book is called The Chamber of Secrets."
+  ],
+  "lie": 2,
+  "n": "The first book is The Philosopher's Stone (Sorcerer's Stone in the US)."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Google was founded by Larry Page and Mark Zuckerberg.",
+   "Microsoft was founded by Bill Gates and Paul Allen.",
+   "Amazon began as an online bookstore."
+  ],
+  "lie": 0,
+  "n": "Google was founded by Larry Page and Sergey Brin."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Wimbledon is played on grass courts.",
+   "The French Open is played on grass courts.",
+   "In tennis, a score of zero is called love."
+  ],
+  "lie": 1,
+  "n": "The French Open is played on clay courts."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "A baseball team gets three strikes before a batter is out.",
+   "A standard baseball game lasts nine innings.",
+   "A baseball diamond has five bases, counting home plate."
+  ],
+  "lie": 2,
+  "n": "A baseball diamond has four bases."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "WWW stands for World Wide Wire.",
+   "The World Wide Web was invented by Tim Berners-Lee.",
+   "URL stands for Uniform Resource Locator."
+  ],
+  "lie": 0,
+  "n": "WWW stands for World Wide Web."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The first iPhone was unveiled in 2007.",
+   "The Android operating system was developed by Microsoft.",
+   "Samsung Galaxy phones run the Android operating system."
+  ],
+  "lie": 1,
+  "n": "Android is developed by Google."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Snow White and the Seven Dwarfs (1937) was Disney's first full-length animated feature.",
+   "Mickey Mouse was created in 1928 by Walt Disney and Ub Iwerks.",
+   "Toy Story, the first fully computer-animated feature film, was made by DreamWorks."
+  ],
+  "lie": 2,
+  "n": "Toy Story was made by Pixar."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Han Solo's ship is called the Starkiller.",
+   "George Lucas created Star Wars.",
+   "Chewbacca is a Wookiee."
+  ],
+  "lie": 0,
+  "n": "Han Solo's ship is the Millennium Falcon."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The company Lego comes from Denmark.",
+   "The Lego company began in Sweden.",
+   "The name Lego comes from the Danish words 'leg godt', meaning 'play well'."
+  ],
+  "lie": 1,
+  "n": "Lego began in Denmark."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Thomas Edison developed a practical incandescent light bulb.",
+   "Alexander Graham Bell patented the telephone in 1876.",
+   "Gutenberg's printing press arrived in Europe in the 1800s."
+  ],
+  "lie": 2,
+  "n": "Gutenberg's press arrived in Europe around 1450."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Usain Bolt is a sprinter from Kenya.",
+   "Lionel Messi is from Argentina.",
+   "Simone Biles competes in gymnastics."
+  ],
+  "lie": 0,
+  "n": "Usain Bolt is from Jamaica."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "A chessboard has 64 squares.",
+   "In chess, the bishop moves in an L-shape.",
+   "Each chess player starts with 16 pieces."
+  ],
+  "lie": 1,
+  "n": "The knight moves in an L-shape; bishops move diagonally."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "A cricket team has eleven players on the field.",
+   "Test cricket matches can last up to five days.",
+   "In cricket, a 'duck' means scoring 100 runs."
+  ],
+  "lie": 2,
+  "n": "A duck means a batter is out for zero runs."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "In Finding Nemo, Nemo is a blue tang.",
+   "In The Lion King, Simba's uncle is Scar.",
+   "Shrek is an ogre."
+  ],
+  "lie": 0,
+  "n": "Nemo is a clownfish; Dory is the blue tang."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Sherlock Holmes was created by Arthur Conan Doyle.",
+   "Alice's Adventures in Wonderland was written by Charles Dickens.",
+   "The Hobbit was written by J.R.R. Tolkien."
+  ],
+  "lie": 1,
+  "n": "It was written by Lewis Carroll."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Shakespeare wrote Romeo and Juliet.",
+   "Shakespeare's Hamlet is set in Denmark.",
+   "William Shakespeare was born in Italy."
+  ],
+  "lie": 2,
+  "n": "Shakespeare was born in Stratford-upon-Avon, England."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The first McDonald's restaurant opened in Canada.",
+   "The sportswear brand Nike is named after the Greek goddess of victory.",
+   "KFC was founded by Colonel Harland Sanders."
+  ],
+  "lie": 0,
+  "n": "The first McDonald's opened in California, USA."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Netflix began by renting DVDs by mail.",
+   "Facebook was launched in 1999.",
+   "Spotify was founded in Sweden."
+  ],
+  "lie": 1,
+  "n": "Facebook was launched in 2004 at Harvard."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Sputnik 1 was launched in 1957.",
+   "Apollo 11 landed humans on the Moon in 1969.",
+   "The United States launched Sputnik 1."
+  ],
+  "lie": 2,
+  "n": "The Soviet Union launched Sputnik 1."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "PDF stands for Portable Document File.",
+   "USB stands for Universal Serial Bus.",
+   "HTML stands for HyperText Markup Language."
+  ],
+  "lie": 0,
+  "n": "PDF stands for Portable Document Format."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "In curling, players slide stones across ice.",
+   "In curling, players hit a puck with sticks.",
+   "Curling is part of the Winter Olympics."
+  ],
+  "lie": 1,
+  "n": "Curlers slide granite stones, not pucks."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "A red card in soccer means the player is sent off.",
+   "Soccer goalkeepers may handle the ball inside their own penalty area.",
+   "A soccer penalty kick is taken from the halfway line."
+  ],
+  "lie": 2,
+  "n": "It is taken from the penalty spot, 12 yards from goal."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Michael Jordan won six NBA titles with the Los Angeles Lakers.",
+   "James Naismith invented basketball in 1891.",
+   "A basketball hoop is ten feet above the floor."
+  ],
+  "lie": 0,
+  "n": "Jordan won six titles with the Chicago Bulls."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Little Prince was written by Antoine de Saint-Exupery.",
+   "In Don Quixote, the hero mistakes windmills for dragons.",
+   "Charlotte's Web is about a spider named Charlotte."
+  ],
+  "lie": 1,
+  "n": "He mistakes windmills for giants."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "In The Wizard of Oz film, Dorothy's slippers are ruby red.",
+   "The 1975 film Jaws is about a great white shark.",
+   "In The Wizard of Oz, a flood carries Dorothy's house to Oz."
+  ],
+  "lie": 2,
+  "n": "A tornado carries Dorothy's house to Oz."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Post-it Notes were invented at Kodak.",
+   "Velcro was inspired by burrs sticking to a dog's fur.",
+   "The microwave oven was invented after a candy bar melted near radar equipment."
+  ],
+  "lie": 0,
+  "n": "Post-it Notes were invented at 3M."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Apple's logo is a bitten apple.",
+   "Apple released the iPhone before the iPod.",
+   "Apple's headquarters are in Cupertino, California."
+  ],
+  "lie": 1,
+  "n": "The iPod came first, in 2001; the iPhone in 2007."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Mario is made by Nintendo.",
+   "Luigi is Mario's brother.",
+   "Sonic the Hedgehog is a Nintendo character."
+  ],
+  "lie": 2,
+  "n": "Sonic is a Sega character."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Rubik's Cube was invented in Japan.",
+   "The Rubik's Cube was invented by Erno Rubik.",
+   "A classic Rubik's Cube has six face colors."
+  ],
+  "lie": 0,
+  "n": "It was invented in Hungary in 1974."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Ford Model T was built by Ford Motor Company.",
+   "Ferrari is a French carmaker.",
+   "Volkswagen means 'people's car' in German."
+  ],
+  "lie": 1,
+  "n": "Ferrari is an Italian carmaker."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Shigetaka Kurita designed the first emoji set in 1999 for a Japanese phone company.",
+   "Email addresses use the @ symbol between user name and domain.",
+   "The word emoji comes from Italian words for emotion and icon."
+  ],
+  "lie": 2,
+  "n": "Emoji comes from Japanese e (picture) and moji (character)."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "The Tour de France is a long-distance running race through Italy.",
+   "The Tour de France is a cycling race.",
+   "The Super Bowl is the championship game of American football."
+  ],
+  "lie": 0,
+  "n": "It is a cycling race, mostly through France."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Charles Dickens wrote A Christmas Carol, featuring Scrooge.",
+   "Frankenstein was written by Bram Stoker.",
+   "George Orwell wrote Nineteen Eighty-Four."
+  ],
+  "lie": 1,
+  "n": "Frankenstein was written by Mary Shelley."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Alfred Hitchcock directed The Birds.",
+   "The Oscars are awarded by the Academy of Motion Picture Arts and Sciences.",
+   "Alfred Hitchcock directed The Godfather."
+  ],
+  "lie": 2,
+  "n": "The Godfather was directed by Francis Ford Coppola."
+ },
+ {
+  "d": "easy",
+  "s": [
+   "Samsung is a Japanese company.",
+   "IKEA is a Swedish company.",
+   "Sony is a Japanese company."
+  ],
+  "lie": 0,
+  "n": "Samsung is a South Korean company."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Bluetooth logo combines the runic initials of King Harald Bluetooth.",
+   "Bluetooth was named after a Norwegian explorer.",
+   "In 1947 a moth was taped into the Harvard Mark II logbook as a computer 'bug'."
+  ],
+  "lie": 1,
+  "n": "It is named after Harald Bluetooth, a Danish king."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Toyota grew out of a company that made automatic looms.",
+   "Nokia began as a paper mill in 1865.",
+   "Nintendo began as a toy robot maker."
+  ],
+  "lie": 2,
+  "n": "Nintendo began in 1889 making playing cards."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "A marathon is exactly 50 kilometers long.",
+   "The marathon is named after the Greek town of Marathon.",
+   "The 26.2-mile marathon distance traces to the 1908 London Olympics."
+  ],
+  "lie": 0,
+  "n": "A marathon is 42.195 kilometers long."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Stanley Cup is named after Lord Stanley of Preston.",
+   "A standard ice hockey game has four periods.",
+   "An ice hockey puck is made of vulcanized rubber."
+  ],
+  "lie": 1,
+  "n": "A standard game has three 20-minute periods."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The All Blacks perform the haka before matches.",
+   "Rugby is named after Rugby School in England.",
+   "A rugby union team fields eleven players."
+  ],
+  "lie": 2,
+  "n": "A rugby union team fields fifteen players."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Phileas Fogg bets he can circle the globe in 60 days.",
+   "In The Hitchhiker's Guide to the Galaxy, the answer to life, the universe and everything is 42.",
+   "Jules Verne's Captain Nemo appears in Twenty Thousand Leagues Under the Sea."
+  ],
+  "lie": 0,
+  "n": "Fogg's bet was to do it in 80 days."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Agatha Christie wrote Murder on the Orient Express.",
+   "Hercule Poirot is a Swiss detective.",
+   "Christie's play The Mousetrap opened in London in 1952."
+  ],
+  "lie": 1,
+  "n": "Poirot is a Belgian detective."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "In Citizen Kane, the dying man's last word is 'Rosebud'.",
+   "Humphrey Bogart starred in Casablanca.",
+   "The film Casablanca is set in Cairo, Egypt."
+  ],
+  "lie": 2,
+  "n": "Casablanca is set in Casablanca, Morocco."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Lord of the Rings films were mainly shot in Canada.",
+   "The Jazz Singer (1927) is known as the first feature film with synchronized dialogue.",
+   "The Lord of the Rings films were directed by Peter Jackson."
+  ],
+  "lie": 0,
+  "n": "They were mainly shot in New Zealand."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Spirited Away won the Oscar for Best Animated Feature.",
+   "Spirited Away was directed by Isao Takahata.",
+   "In My Neighbor Totoro, children meet a giant forest spirit."
+  ],
+  "lie": 1,
+  "n": "It was directed by Hayao Miyazaki."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The first message sent over ARPANET in 1969 was 'LO', before the system crashed.",
+   "The first webcam watched a coffee pot at Cambridge University.",
+   "The first .com domain ever registered was google.com."
+  ],
+  "lie": 2,
+  "n": "The first .com domain was symbolics.com in 1985."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Tomlinson picked the # symbol for email addresses.",
+   "Ray Tomlinson sent the first network email in 1971.",
+   "Wikipedia launched in 2001."
+  ],
+  "lie": 0,
+  "n": "Tomlinson picked the @ symbol."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Ada Lovelace wrote what is regarded as the first computer algorithm.",
+   "Charles Babbage designed the Analytical Engine in the 1930s.",
+   "Konrad Zuse built the Z3 computer in Germany in 1941."
+  ],
+  "lie": 1,
+  "n": "Babbage designed it in the 1830s."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The name Google comes from googol, a 1 followed by 100 zeros.",
+   "Google's founders met at Stanford University.",
+   "Google's original name was WebCrawl."
+  ],
+  "lie": 2,
+  "n": "Google's original name was BackRub."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Google acquired YouTube in 2012.",
+   "The first YouTube video, 'Me at the zoo', was uploaded in 2005.",
+   "Jawed Karim, a YouTube co-founder, uploaded that first video."
+  ],
+  "lie": 0,
+  "n": "Google acquired YouTube in 2006."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Starbucks logo shows a twin-tailed siren.",
+   "Starbucks began as a doughnut shop.",
+   "The first Starbucks opened in Seattle in 1971."
+  ],
+  "lie": 1,
+  "n": "It began selling coffee beans, tea and spices."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The first soccer World Cup was held in Uruguay in 1930.",
+   "Pele won three World Cups as a player.",
+   "The first soccer World Cup was hosted by Brazil."
+  ],
+  "lie": 2,
+  "n": "The first World Cup was hosted by Uruguay."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The first modern Olympics took place in Paris in 1896.",
+   "Ancient Olympic Games were held at Olympia in Greece.",
+   "Tug of war was an Olympic event from 1900 to 1920."
+  ],
+  "lie": 0,
+  "n": "The first modern Olympics took place in Athens in 1896."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Muhammad Ali was born Cassius Clay.",
+   "Ali won his Olympic gold at the 1964 Tokyo Games.",
+   "Ali won Olympic gold at the 1960 Rome Games."
+  ],
+  "lie": 1,
+  "n": "He won Olympic gold in Rome in 1960."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Monaco Grand Prix is run on city streets.",
+   "Michael Schumacher won seven Formula One world titles.",
+   "Ayrton Senna was from Argentina."
+  ],
+  "lie": 2,
+  "n": "Senna was from Brazil."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Deep Blue defeated Garry Kasparov in 1987.",
+   "IBM's Watson computer won the quiz show Jeopardy! in 2011.",
+   "The chess computer Deep Blue was built by IBM."
+  ],
+  "lie": 0,
+  "n": "Deep Blue beat Kasparov in 1997."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Martin Cooper of Motorola made the first handheld mobile phone call.",
+   "Cooper's first call was to his wife.",
+   "That first handheld call took place in New York City in 1973."
+  ],
+  "lie": 1,
+  "n": "Cooper called rival Joel Engel at Bell Labs."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "George Eastman founded Kodak.",
+   "Edwin Land invented instant photography and founded Polaroid.",
+   "Kodak engineer Steven Sasson built the first digital camera in 1995."
+  ],
+  "lie": 2,
+  "n": "Sasson built it in 1975."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Tetris was created by Nintendo engineers in Japan.",
+   "Atari released the arcade game Pong in 1972.",
+   "Namco released Pac-Man in 1980."
+  ],
+  "lie": 0,
+  "n": "Alexey Pajitnov created Tetris in Moscow."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The Boeing 747 is nicknamed the 'Jumbo Jet'.",
+   "Concorde was built by Boeing and Lockheed.",
+   "Concorde flew at about twice the speed of sound."
+  ],
+  "lie": 1,
+  "n": "It was built by British and French companies."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Alfred Nobel invented dynamite.",
+   "Guglielmo Marconi was Italian.",
+   "Alfred Nobel was Norwegian."
+  ],
+  "lie": 2,
+  "n": "Alfred Nobel was Swedish."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Karl Benz was a Dutch engineer.",
+   "Laszlo Biro, a Hungarian, invented the ballpoint pen.",
+   "Karl Benz patented his gasoline automobile in 1886."
+  ],
+  "lie": 0,
+  "n": "Benz was a German engineer."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Dr. Seuss was the pen name of Theodor Geisel.",
+   "Green Eggs and Ham uses 500 different words.",
+   "Dr. Seuss wrote The Cat in the Hat."
+  ],
+  "lie": 1,
+  "n": "It uses only 50 different words."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Matilda, in Roald Dahl's novel, has telekinetic powers.",
+   "Roald Dahl wrote Charlie and the Chocolate Factory.",
+   "Roald Dahl was born in Australia."
+  ],
+  "lie": 2,
+  "n": "Dahl was born in Wales."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Mark Twain was a British author.",
+   "Mark Twain's real name was Samuel Clemens.",
+   "Mark Twain wrote Tom Sawyer."
+  ],
+  "lie": 0,
+  "n": "Twain was American, from Missouri."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The word Bollywood blends Bombay and Hollywood.",
+   "Bollywood is based in Chennai.",
+   "Bollywood mainly makes Hindi-language films."
+  ],
+  "lie": 1,
+  "n": "Bollywood is based in Mumbai."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Akira Kurosawa directed Rashomon.",
+   "Parasite was the first non-English-language film to win Best Picture.",
+   "Seven Samurai was directed by Yasujiro Ozu."
+  ],
+  "lie": 2,
+  "n": "It was directed by Akira Kurosawa."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Adidas and Puma were founded by two cousins.",
+   "Adidas and Puma were founded by the brothers Adi and Rudolf Dassler.",
+   "Both Adidas and Puma began in Herzogenaurach, Germany."
+  ],
+  "lie": 0,
+  "n": "They were founded by brothers."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "Coca-Cola was first sold as a medicinal tonic.",
+   "Coca-Cola was first sold in New York in 1886.",
+   "Pepsi was originally called Brad's Drink."
+  ],
+  "lie": 1,
+  "n": "It was first sold in Atlanta in 1886."
+ },
+ {
+  "d": "medium",
+  "s": [
+   "The QR code was invented in 1994 by Denso Wave in Japan.",
+   "Sony's original PlayStation launched in Japan in 1994.",
+   "The Sony Walkman was launched in 1989."
+  ],
+  "lie": 2,
+  "n": "The Walkman launched in 1979."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Hewlett-Packard was founded in a garage in Seattle.",
+   "Sony's first product was an electric rice cooker.",
+   "HP's first product, an audio oscillator, was bought by Disney for Fantasia."
+  ],
+  "lie": 0,
+  "n": "HP was founded in a garage in Palo Alto, California."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Astronaut Alan Shepard hit golf balls on the Moon.",
+   "Shepard hit golf balls on the Moon during Apollo 11.",
+   "Dimples on a golf ball reduce air drag."
+  ],
+  "lie": 1,
+  "n": "Shepard did it during Apollo 14, in 1971."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Table tennis was once nicknamed whiff-whaff.",
+   "Table tennis joined the Olympics in 1988.",
+   "Table tennis joined the Olympics in 1936."
+  ],
+  "lie": 2,
+  "n": "It joined the Olympics in 1988."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The Ashes urn is about a metre tall.",
+   "The Ashes cricket rivalry traces to a mock obituary printed in 1882.",
+   "The first Test match was played at the Melbourne Cricket Ground in 1877."
+  ],
+  "lie": 0,
+  "n": "The urn is only about 11 centimetres tall."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Olympic gold medals are mostly silver with a thin gold plating.",
+   "Winners at the 1896 Olympics received gold medals.",
+   "Spyridon Louis won the first Olympic marathon, in 1896."
+  ],
+  "lie": 1,
+  "n": "1896 winners received silver medals."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Ben-Hur won 11 Oscars.",
+   "The Return of the King won 11 Oscars.",
+   "Titanic won 14 Oscars."
+  ],
+  "lie": 2,
+  "n": "Titanic won 11 Oscars."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Psycho's shower scene used real ketchup as blood.",
+   "Chocolate syrup stood in for blood in the Psycho shower scene.",
+   "The Wilhelm scream is a famous reused film sound effect."
+  ],
+  "lie": 0,
+  "n": "It used chocolate syrup."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "George Orwell's real name was Eric Blair.",
+   "Orwell's pen name came from a river in Scotland.",
+   "Animal Farm was published in 1945."
+  ],
+  "lie": 1,
+  "n": "It came from the River Orwell in England."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Moby-Dick opens with the line 'Call me Ishmael'.",
+   "Moby-Dick was partly inspired by the whaleship Essex, sunk by a whale.",
+   "Herman Melville published Moby-Dick in 1881."
+  ],
+  "lie": 2,
+  "n": "Moby-Dick was published in 1851."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The first web banner ad was for Coca-Cola.",
+   "The first spam email was sent in 1978.",
+   "The first web banner ad appeared in 1994 on HotWired."
+  ],
+  "lie": 0,
+  "n": "It was for AT&T."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Douglas Engelbart demonstrated the computer mouse in 1968.",
+   "The first mouse prototype had a glass shell.",
+   "The Xerox Alto was a 1973 computer with a graphical interface."
+  ],
+  "lie": 1,
+  "n": "It had a wooden shell."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Margaret Hamilton led the software team for the Apollo missions.",
+   "The ENIAC computer was completed in 1945.",
+   "ENIAC used about 1,700 vacuum tubes."
+  ],
+  "lie": 2,
+  "n": "ENIAC used about 17,000 vacuum tubes."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The original Monopoly board used London streets.",
+   "Monopoly grew out of The Landlord's Game, created by Lizzie Magie.",
+   "Monopoly's property names come from Atlantic City."
+  ],
+  "lie": 0,
+  "n": "It used Atlantic City streets."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Disney's early character Oswald the Lucky Rabbit came before Mickey.",
+   "Mickey Mouse was originally to be named Marvin.",
+   "Steamboat Willie (1928) had synchronized sound."
+  ],
+  "lie": 1,
+  "n": "Mickey was originally to be named Mortimer."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Instagram started as an app called Burbn.",
+   "Amazon's original name was Cadabra.",
+   "Twitter was originally called Chirp."
+  ],
+  "lie": 2,
+  "n": "Twitter was originally called twttr."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The first text message read 'Hello world'.",
+   "The first text message was sent on 3 December 1992.",
+   "It was sent from a computer to a mobile phone."
+  ],
+  "lie": 0,
+  "n": "It read 'Merry Christmas'."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The QWERTY layout was designed to reduce typewriter jams.",
+   "QWERTY was designed in the 1950s for computers.",
+   "The word 'typewriter' can be typed using only the top letter row."
+  ],
+  "lie": 1,
+  "n": "It dates from the 1870s typewriters."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The first Tour de France was held in 1903.",
+   "Tour leaders wear a yellow jersey.",
+   "The yellow jersey is yellow to match the Tour's sunny weather."
+  ],
+  "lie": 2,
+  "n": "It matches the yellow paper of the sponsoring newspaper."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The first Super Bowl was played in 1977.",
+   "Super Bowl games are numbered with Roman numerals.",
+   "The Super Bowl trophy is named for Vince Lombardi."
+  ],
+  "lie": 0,
+  "n": "It was played in 1967."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Bobby Fischer beat Boris Spassky for the world chess title in 1972.",
+   "The 1972 Fischer-Spassky match was held in Moscow.",
+   "Bobby Fischer was born in the United States."
+  ],
+  "lie": 1,
+  "n": "It was held in Reykjavik, Iceland."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The first transatlantic telegraph cable, laid in 1858, failed after a few weeks.",
+   "Morse's first official long-distance telegraph message went from Washington to Baltimore.",
+   "Morse's 1844 message was 'Come here, Watson'."
+  ],
+  "lie": 2,
+  "n": "Morse sent 'What hath God wrought'."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "The Lumiere brothers' first public film screening was in London.",
+   "The Lumiere brothers were French.",
+   "Edison's Kinetoscope was a peep-show film viewer."
+  ],
+  "lie": 0,
+  "n": "It was in Paris in 1895."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Barbie was introduced in 1959.",
+   "Barbie was named after Ruth Handler's sister.",
+   "Ken was named after Ruth Handler's son."
+  ],
+  "lie": 1,
+  "n": "She was named after Handler's daughter Barbara."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Mario was named after Nintendo's landlord, Mario Segale.",
+   "Game Boy was bundled with Tetris in 1989.",
+   "Mario first appeared in Super Mario Bros. in 1985."
+  ],
+  "lie": 2,
+  "n": "He first appeared in Donkey Kong in 1981."
+ },
+ {
+  "d": "hard",
+  "s": [
+   "Pizza Hut delivered a pizza to the ISS in 2011.",
+   "The first tweet from space was sent in 2009.",
+   "The first email from space was sent in 1991."
+  ],
+  "lie": 0,
+  "n": "It was delivered in 2001."
+ }
+]
