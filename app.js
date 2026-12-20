@@ -377,5 +377,5 @@ $('hb-end').onclick = endGame;
 $('b-again').onclick = () => location.href = location.pathname;
 $('b-copy').onclick = () => { navigator.clipboard.writeText($('l-link').value); $('b-copy').textContent = 'Copied'; };
 const qs = new URLSearchParams(location.search).get('code');
-if (qs) $('j-code').value = qs.toUpperCase().slice(0, 4);
+if (qs) { $('j-code').value = qs.toUpperCase().slice(0, 4); $('host-card').classList.add('hidden'); }
 show('home');
