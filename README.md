@@ -1,7 +1,7 @@
 # Spot the Fib
 
 Up to 20 players. Three facts, one is untrue. Click it.
-Right: +10. Fastest right answer: +20. Wrong: -5. No answer: 0. 20 seconds per round.
+Right: +10. Fastest right answer: +20. Wrong: -5. No answer: 0. 30 seconds per round. Players can change their answer until time is up. The fastest bonus goes to the earliest final right answer. The host can click "Show answer now" to end a round early.
 
 ## Play
 1. Host opens the site, types a name, clicks "Create game".

@@ -4,7 +4,7 @@
 
 const PREFIX = 'spot-the-fib-';
 const MAX_PLAYERS = 20;
-const ROUND_SECS = 20;
+const ROUND_SECS = 30;
 const PTS_RIGHT = 10, PTS_FASTEST = 20, PTS_WRONG = -5;
 const $ = id => document.getElementById(id);
 const VIEWS = ['home', 'lobby', 'round', 'wait', 'end'];
@@ -169,7 +169,7 @@ function nextRound() {
 }
 
 function handleAnswer(p, i) {
-  if (phase !== 'round' || p.choice !== null || ![0, 1, 2].includes(i)) return;
+  if (phase !== 'round' || p.choice === i || ![0, 1, 2].includes(i)) return;
   p.choice = i; p.at = Date.now();
   checkAllAnswered();
 }
@@ -178,7 +178,6 @@ function checkAllAnswered() {
   const live = [...players.values()].filter(p => p.connected);
   const done = live.filter(p => p.choice !== null).length;
   $('hb-info').textContent = 'Round ' + roundNo + ': ' + done + '/' + live.length + ' answered';
-  if (live.length && done === live.length) doReveal();
 }
 
 function doReveal() {
@@ -264,11 +263,11 @@ function renderRound(m) {
   const box = $('r-opts'); box.textContent = '';
   m.s.forEach((txt, i) => {
     const b = document.createElement('button'); b.className = 'opt'; b.textContent = txt;
-    if (myChoice !== null) { b.disabled = true; if (i === myChoice) b.classList.add('mine'); }
+    if (i === myChoice) b.classList.add('mine');
     b.onclick = () => pick(i);
     box.append(b);
   });
-  if (myChoice !== null) $('r-status').textContent = 'Locked in. Waiting for others...';
+  if (myChoice !== null) $('r-status').textContent = 'Answer saved. You can still change it.';
   clientDeadline = Date.now() + m.secs * 1000;
   clearInterval(tick); tick = setInterval(updateTimer, 100); updateTimer();
   show('round');
@@ -280,10 +279,10 @@ function updateTimer() {
   if (!left) clearInterval(tick);
 }
 function pick(i) {
-  if (myChoice !== null) return;
+  if (myChoice === i) return;
   myChoice = i;
-  [...$('r-opts').children].forEach((b, k) => { b.disabled = true; if (k === i) b.classList.add('mine'); });
-  $('r-status').textContent = 'Locked in. Waiting for others...';
+  [...$('r-opts').children].forEach((b, k) => b.classList.toggle('mine', k === i));
+  $('r-status').textContent = 'Answer saved. You can still change it.';
   if (isHost) handleAnswer(players.get(myName), i); else hostConn.send({ t: 'answer', i });
 }
 
